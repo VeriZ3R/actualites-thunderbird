@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29T16:55:36+00:00",
+  "updated": "2026-11-30T00:08:59+00:00",
   "categories": {
     "Suisse & Monde": [
       {
@@ -19,6 +19,12 @@
         "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQY2FENFRnSlhKOXZyUUxycklTd01kc25EMDhKYjhsUFBVVG9sNjlsS0hiLW93WkxfVE1Od29tVW16VnpwaDNBTXFzYVlPUEZ6ZF9yUy1nakdZenZnOXhnT2tQVDM0ZTZQVVVPRUFLOW5PYzUxY3NPWG1UMk5iU0dod2lKYlFXcTF4eFRJT0Nuc1B4dTdjbFBvZ1FqLUxXck1ielNYZ3d0NmY4RklYc0pqd2ZlMnJLWUNDNlJ3YmNEMUdZOG9sbnh1RnlvbW5JaVJVdzF3T0RLVHhmX0M4OGNj?oc=5",
         "source": "Le Temps",
         "published": "Thu, 30 Apr 2026 07:00:00 GMT"
+      },
+      {
+        "title": "Dessin du 30 novembre: AVS",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZkR5aldyUDl6bnNjSlk1cGlSNkY5Vk9XXzN6aWQtN1FnYW5YNTY2TVRRUzBLTlQzZzFGZXNpR3MxeHJVazRMVUo5dGZSWXZpSENUQ1BRTzRSWUdFdUhWVWlDY0lFcWhvVjZPRFhhUTNnWHU1c05tb3c3OVZ2VGJlcC1ZSE9XUWlmZmhVdmxHQQ?oc=5",
+        "source": "Tribune de Genève",
+        "published": "Sun, 29 Nov 2026 19:11:29 GMT"
       },
       {
         "title": "L'inaction d'Ignazio Cassis concernant Gaza dénoncée par 25 avocats auprès de la Cour pénale internationale",
@@ -43,12 +49,6 @@
         "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbW00VGo2ZEJJS1hBUHZ2V3J1cWZNVThiZVZCaXpiYkVhMGU5SHNNYTVmMFhQdTlYT0M2cGVBNWFacWVFQVMzd0pjamNKblB1VGt4SjFUOVZNdWdXY3RHNVZVWi14Nlk2SzA0LVloYWNNVmJyd1lmZEZjZ1Bhd0NpYm5BSk52TlhSZ2J2LVVnblFvWnpkaTcxTnQxREc3cjVjT0RuS01DbUFPWnlvejU2UWNzRC0tRU92ckJ6NzJrWjBfdw?oc=5",
         "source": "rts.ch",
         "published": "Sun, 24 May 2026 07:00:00 GMT"
-      },
-      {
-        "title": "Une 32e édition de la Bourse aux armes à Lausanne",
-        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQNFhTWVB5dzdreVlDNUl6Qlh5ajJYMmVoZDhDa0ZRUGgtLXhZdUdOMGwwV3J2S0ZsaFhSTExYRF9EVE9QU1Z6UWQ3bHNSM040X0x1bDFleW13LXRVc3RFa29SVjRPeWIwclEwSmhTbUpEc2k0ZTJodWw3NTljdW4wQldsOGItYkZRUXJZS1hYZlM?oc=5",
-        "source": "Rhône FM",
-        "published": "Sun, 29 Nov 2026 09:28:00 GMT"
       }
     ],
     "Horlogerie": [
@@ -115,10 +115,10 @@
         "published": "Mon, 02 Mar 2026 08:00:00 GMT"
       },
       {
-        "title": "La guerre se prépare en orbite : l’US Space Force dévoile le premier « porte-avions » spatial !",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYnZDYjlOTXhRUHBlaE55MTAzUEdveWMweVNYVkluRHBfbmNvRDI3b3pRLThLSzZkN3FBQmRhSFhOZWZTUzFTN3gyaXZ6dFMwWUFzS2ZmQ1FDQ0xYeHBSZXRYeEktcHg0ckZnVmFyYW9NWmRMSzY2VEdtU2NubWctTFo3bUsxVnhjS1EyMFA0N1ByemtKc0Z1X2xicS1TaXpGbExyc1V2OG9MQXRxM0ZOTUJYU1ZCZWhDcUx0Q2FNUHFULW5pNERnOFY1V1E3REFlQmlSOXdMeWg?oc=5",
+        "title": "La Nasa va tester la fibre laser dans l'espace !",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTmhwYXhjVWItcmFlOHhDY0FZZ0lfbXdha1NramJwbERXbmpHZUNvM2J2dWxQTE5fb2F1YXNVSlVzMEJvN2RKalJXOW9fRUp4VmRJcmszdVJFR2lSVU14THhEQXUwNVZzWlAwalI2WkFGQUxwS3pET2RkNEdkVklFNWlQZU4yc1JvVmVrUUswR0I0RVV4YlVLQWhLU3c5MzBzdzBGMzMtb2h6N0JRSi1FRmFzWGdHdmc?oc=5",
         "source": "Futura, le média qui explore le monde",
-        "published": "Thu, 27 Mar 2025 07:00:00 GMT"
+        "published": "Tue, 25 Jan 2022 08:00:00 GMT"
       },
       {
         "title": "\"Digne de Star Wars\": 242 mètres de long, 684 de large pour 120.000 tonnes, la Chine dévoile un projet de porte-avions spatial géant qui tient autant de la démonstration de puissance que de la propagande",
@@ -127,10 +127,10 @@
         "published": "Tue, 03 Feb 2026 08:00:00 GMT"
       },
       {
-        "title": "La Nasa va tester la fibre laser dans l'espace !",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTmhwYXhjVWItcmFlOHhDY0FZZ0lfbXdha1NramJwbERXbmpHZUNvM2J2dWxQTE5fb2F1YXNVSlVzMEJvN2RKalJXOW9fRUp4VmRJcmszdVJFR2lSVU14THhEQXUwNVZzWlAwalI2WkFGQUxwS3pET2RkNEdkVklFNWlQZU4yc1JvVmVrUUswR0I0RVV4YlVLQWhLU3c5MzBzdzBGMzMtb2h6N0JRSi1FRmFzWGdHdmc?oc=5",
+        "title": "La guerre se prépare en orbite : l’US Space Force dévoile le premier « porte-avions » spatial !",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYnZDYjlOTXhRUHBlaE55MTAzUEdveWMweVNYVkluRHBfbmNvRDI3b3pRLThLSzZkN3FBQmRhSFhOZWZTUzFTN3gyaXZ6dFMwWUFzS2ZmQ1FDQ0xYeHBSZXRYeEktcHg0ckZnVmFyYW9NWmRMSzY2VEdtU2NubWctTFo3bUsxVnhjS1EyMFA0N1ByemtKc0Z1X2xicS1TaXpGbExyc1V2OG9MQXRxM0ZOTUJYU1ZCZWhDcUx0Q2FNUHFULW5pNERnOFY1V1E3REFlQmlSOXdMeWg?oc=5",
         "source": "Futura, le média qui explore le monde",
-        "published": "Tue, 25 Jan 2022 08:00:00 GMT"
+        "published": "Thu, 27 Mar 2025 07:00:00 GMT"
       },
       {
         "title": "Depuis 2022, un avion spatial militaire chinois a largué au moins 9 objets en orbite : les États-Unis en dévoilent une première image",
@@ -153,10 +153,10 @@
     ],
     "Économie": [
       {
-        "title": "«Ça ne tient pas la route»: la Suisse répond aux surtaxes américaines",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQSTF5dVNHYk9ZR1B0Z19mWVpTQmZyN0ZYd2ZiY2poOXFDTkxMNkdoNl9Yb0RCWktyQy15TUNfcVg2VnlMWjBkdnlKVnVzSWxpYTg1SEJnYVNLaW9Vd1VGRWMtN3lZblBNUWVzR010NXdwR2N4VXE0aU9UdElBRWVwTnVwd3R6ZmhkbWhsSTJaT1BEZ0Fva21ldUZJelFqeXJjZnFZUHpnZGdMdXVUamh6eGtnQ05xZw?oc=5",
-        "source": "Watson",
-        "published": "Wed, 25 Nov 2026 21:33:27 GMT"
+        "title": "Suisse : les électeurs votent l’allègement des règles sur les exportations d’armes",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYlBlNk9hV2RWdEoxRVpGQnJoRE5yd3VCQ29neDdXelgxekxDZ190ZmctXzFfSFdFMmwyOUFqM3JQajY4d251YXpFdFcwUmFNTW1HcEtiVzRoTldzblpucWxzTG0zVF9yOFRobEFkOWR5dWxuZm9WUXctcUkyVTJNNHktdE9rNml0RzVKLV91VnNBNW9qODlQUHlodWNSWVBfakxybU9HcWthN1N4V1N5U3RtempzTTVaWGc?oc=5",
+        "source": "Sud Ouest",
+        "published": "Sun, 29 Nov 2026 11:03:30 GMT"
       },
       {
         "title": "Emmenée par l’industrie pharmaceutique, l’économie suisse a pressé sur l’accélérateur ce printemps",
