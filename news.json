@@ -1,13 +1,7 @@
 {
-  "updated": "2026-12-05T21:52:53+00:00",
+  "updated": "2026-12-06T03:13:43+00:00",
   "categories": {
     "Suisse & Monde": [
-      {
-        "title": "Fil d’actualité: Politique commerciale de Donald Trump 2.0 – conséquences pour la Suisse",
-        "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcDhvSVJmckZOUzNtaE1QczFMazdwYzU0a3lCbDJnX0l1Nm1aTXRETUp1ckJVUTRVeXRYWW5ybHc3RjJibks1X244cS00WGZYdXZ0TWZEaDlwQldiUlR6bTZVNEZfOW11cTA1V19WTDUyUnRWYUlxbFR5aUpMMW9tZ3ZIMGYxZS1yX1lLX2M3OVFRdlJFU1UwVGdsWTNCM09nNGtKUEdtbklhNjhfckdsaU85MlpWWEV2b3RMbng0NWxIQk0?oc=5",
-        "source": "Economiesuisse",
-        "published": "Wed, 25 Nov 2026 08:00:00 GMT"
-      },
       {
         "title": "La Suisse en passe de devenir le prochain pays hôte des Jeux olympiques d'hiver 2038?",
         "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcHUwcmRVNnpRbTZfb3hLcVFueFVHNVA5YlVPTW5BRnR4R1ppX29MajZDSWZ2Tjc0SmhERkF2V1pMM0hEZzY3UlZYRDlKTVpOaXE2U2dGUXJTQ0NqRkZjM0RHdy01bkswLXdnYnVrMUVwbExOSWFMOV80aUVvZDYza2M1VmJyREtyY3B6Y3NOU2JRYldRemJfMzROQVNFQ1NKcGoyNnJVSDdrNmxlN19oVy1DNmNlMHhrQkRDR3pla1pRX1RkWDBvOTk0RlJIemFpMFp0ZA?oc=5",
@@ -33,22 +27,28 @@
         "published": "Sat, 05 Dec 2026 10:50:25 GMT"
       },
       {
-        "title": "La réunion des grands copains: les meilleures caricatures de la semaine",
-        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSXZIdGVMWEc4eHpiWVR4VzlBOG80WElRTFVOWHFhM3M1SmFiYkJybUN0X3JSU2s3MWZHNmNrdmpBcGt2VnlnZU9ndTdtVURWeVMzLUZBVEFJYld1cFVuWDdlYk9laUtrU1VUZE1DaWpEN2QxM05GQm5TejhyS1NYT0hCZ3dTekR6TTFtUXlnWVhxR1l3dlFHUzFCVE9tRTVZQjJHdk05OWViU00ta1psTlRyaHNqNUg0R2htbl9xTnN1Zw?oc=5",
-        "source": "Watson",
-        "published": "Sat, 21 Nov 2026 08:00:00 GMT"
-      },
-      {
         "title": "La Genève internationale a besoin d’une Suisse neutre",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUzNYTE9la25jMzA5Zk1JbXA0eDRsSjBxcXlDZkRIR2FLTWZjNUUtTTJJUWZ1aERNWUtfaW1MZFdNSXBkcm9ma3czUk1OVmt5Y3lOX1dOdmdlYnREZDNmeURzdjgtMXJ0MHA4Z2lkRW5XUDJXMUwzVWxwbGQyX0tmdGxKZTBtTHdvc1VrNlFWVVptbjJiSXk2QVYzc1dvSUVDTlpZb01CQ1FKUGc?oc=5",
         "source": "UDC Suisse",
         "published": "Wed, 23 Sep 2026 07:00:00 GMT"
       },
       {
+        "title": "La réunion des grands copains: les meilleures caricatures de la semaine",
+        "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSXZIdGVMWEc4eHpiWVR4VzlBOG80WElRTFVOWHFhM3M1SmFiYkJybUN0X3JSU2s3MWZHNmNrdmpBcGt2VnlnZU9ndTdtVURWeVMzLUZBVEFJYld1cFVuWDdlYk9laUtrU1VUZE1DaWpEN2QxM05GQm5TejhyS1NYT0hCZ3dTekR6TTFtUXlnWVhxR1l3dlFHUzFCVE9tRTVZQjJHdk05OWViU00ta1psTlRyaHNqNUg0R2htbl9xTnN1Zw?oc=5",
+        "source": "Watson",
+        "published": "Sat, 21 Nov 2026 08:00:00 GMT"
+      },
+      {
         "title": "Israël, Starlink, Ebola et Suisse : les informations de la nuit",
         "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcEpaVFBtcFNubzRRSUNTYlhhWTVKQXBWY1dPeFVTWjlNWDNnblBwX3JXdGlHNDhSWTdfYXdacndxSFp0MWxhTTBjLW1WQVhzenV1cnJzY2lfaTFvaEJVWm5UTFh6ckJpUEQyWDcxVzI1ejlYQ3BwbVVMcUhZVHhWTkFRN3FLT1ZYRG92dVBHX3RmX19zek5ySHM3ZTM1VDh4RFNENGZlV3V5aEdHdE4wR3FqWGQ2N3V4SHc3ZFpjUl9NcjZhRGFMUmpzZW13clo1eGxr?oc=5",
         "source": "Courrier international",
         "published": "Mon, 30 Nov 2026 04:57:32 GMT"
+      },
+      {
+        "title": "VIDÉO. Suisse: la neutralité remise en question",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUlpMN0dqVldaOGc1ZW1icTdfSzl4eGI4emxPeTgwSEtsMFRuZWdpcFVHa0hlNGd1ek0wQ0lWMkVYQmR3OVBTaUhRZk5MaXJHUUY2c1dvSjFiSG9sOXNjQlhtUEZwb1RUSWd2TloxY3JPbkR3RlVUWlZ4bTFfY1h2Y00zbmJObFM4NTZGSk1QbkFCeGhJZW1FSVdodnludGdCLXc?oc=5",
+        "source": "tv5monde",
+        "published": "Sun, 29 Nov 2026 19:18:05 GMT"
       }
     ],
     "Horlogerie": [
@@ -165,16 +165,16 @@
         "published": "Tue, 20 Oct 2026 07:00:00 GMT"
       },
       {
-        "title": "Ce plan socialiste pour soutenir l'économie suisse est rejeté",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMEd2RVdVbUpmZTBXVjNEc2Z5dDN3X3h4N2d2OTJXdGZpQVVDQzFfSnZZazFVZE9DMXhrdGRnZVJKNnAzdzh5cm9vb3EyUVF4Yk4tRDlVZ04zZzdzbTdCRndNNlpOYmhxME91V3F4Qm5lYkpNTHNFOGFLdU1OZHhwNkRoQjVCbmZJOTh0MlJmc1Z3WURBWjV0RzF2VnYtVFhOdGNGZEdtNzlsMVMtOFZfWEJsWE4?oc=5",
-        "source": "Watson",
-        "published": "Fri, 21 Aug 2026 07:00:00 GMT"
-      },
-      {
         "title": "Les entreprises exportatrices sont les moteurs de la productivité suisse",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLXZmdXRxMGU5VlFXSlVKTml3RTJ3NzhtTExMQWVqSWJxRjE1TUZYTk13OU9NSVA3NTU2dGExQ2lIWXlqSlBpZjVwZnZqNW84cU9JRjVjX1lIN3J6Z3RUMmhleXZiZTVONW1GV09kM0c4Zkh3b0Jaa1lNQjA4VE11Z1lBX19DTGkyV0Y0TC1FVnFiaS1HVGhqSm1DRE1LbHBGVUhSSmM4ZEpxZkxhZ0pUaWpYcEU?oc=5",
         "source": "Economiesuisse",
         "published": "Thu, 19 Mar 2026 07:00:00 GMT"
+      },
+      {
+        "title": "Ce plan socialiste pour soutenir l'économie suisse est rejeté",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMEd2RVdVbUpmZTBXVjNEc2Z5dDN3X3h4N2d2OTJXdGZpQVVDQzFfSnZZazFVZE9DMXhrdGRnZVJKNnAzdzh5cm9vb3EyUVF4Yk4tRDlVZ04zZzdzbTdCRndNNlpOYmhxME91V3F4Qm5lYkpNTHNFOGFLdU1OZHhwNkRoQjVCbmZJOTh0MlJmc1Z3WURBWjV0RzF2VnYtVFhOdGNGZEdtNzlsMVMtOFZfWEJsWE4?oc=5",
+        "source": "Watson",
+        "published": "Fri, 21 Aug 2026 07:00:00 GMT"
       },
       {
         "title": "Dans un contexte de crise à l’international, l'économie vaudoise marche au ralenti",
