@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T03:28:15+00:00",
+  "updated": "2026-12-07T15:14:49+00:00",
   "categories": {
     "Suisse & Monde": [
       {
@@ -33,12 +33,6 @@
         "published": "Sat, 21 Nov 2026 08:00:00 GMT"
       },
       {
-        "title": "L'accent des autres - De Sénégal à la Suisse, tour d'actualité des médias francophones",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPOS1qdmFONWFUSDEwQ0c1R24tbmMta2w2UE9MM1d0dmVmdTctRFZ1bnQ4UXdVRUNIRE9zSnM4QVhTcXhxZ1ZMZGhZc2hhU1FKNEJRUl90VGZEYXdIRjlPTUZtZDU3QVg4aGJGbFJFWDhDMl9iM1QxT1hHa014bkVaamIxVWJPOV9KYVMyY1U0OEVCYXlUVGRiaUFsX21EdHVwd09VLTZTVk9uM3RZY1J3OHRRNXNybzhGVnlmQ3E3c3pVZWgzLXBZSHRFVy1ST1Q3SkpZY1k2TTRveG1pVTdsVVZB?oc=5",
-        "source": "RFI",
-        "published": "Sat, 05 Dec 2026 10:50:25 GMT"
-      },
-      {
         "title": "Israël, Starlink, Ebola et Suisse : les informations de la nuit",
         "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcEpaVFBtcFNubzRRSUNTYlhhWTVKQXBWY1dPeFVTWjlNWDNnblBwX3JXdGlHNDhSWTdfYXdacndxSFp0MWxhTTBjLW1WQVhzenV1cnJzY2lfaTFvaEJVWm5UTFh6ckJpUEQyWDcxVzI1ejlYQ3BwbVVMcUhZVHhWTkFRN3FLT1ZYRG92dVBHX3RmX19zek5ySHM3ZTM1VDh4RFNENGZlV3V5aEdHdE4wR3FqWGQ2N3V4SHc3ZFpjUl9NcjZhRGFMUmpzZW13clo1eGxr?oc=5",
         "source": "Courrier international",
@@ -49,6 +43,12 @@
         "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRFV5Uk04NlkyMjZ3NV9ybERINVBEY2toLVdORU0yaWdxQXpYTVk2UnF6RnVxSGJmRmJjdFRZWlVvaVJhWlZWNHlqbEdIRkNWUU1kMkdqbjN1MHJGcE1HN1hwVlNqUnpDUHJOd1dlQlFDQ3hyZUx0WU05eWxfaFpuU19CMUZPdWFMYlowN0MtYnlOQjRF?oc=5",
         "source": "Tribune de Genève",
         "published": "Mon, 29 Jun 2026 07:00:00 GMT"
+      },
+      {
+        "title": "Suisse-Algérie ambiance",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZTVZpc0FPSGdjWGF1Nk1DcEJfUEh0WThzS3IzSk8zbW1fdTh0cGhGTXpNRGwwbzhpZVVEQmZHNFVyUWhITWRXWXU2eUlVMVoxUzRuNzhKU0RTOVNXcTdpNFpPZWo5dU9NTl9Sc1QxdzA0X29abGc?oc=5",
+        "source": "Le Nouvelliste",
+        "published": "Tue, 07 Jul 2026 00:36:55 GMT"
       }
     ],
     "Horlogerie": [
@@ -69,12 +69,6 @@
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zeEtZb0YyQldIZU5pUlNDRDdKeVVJQjZNZ00zelJ0cndYOEpBbWJTNmQ3UlFreVM2clJDRHd0SVlLVVlyX2ExQllwbWUtYURBY1dqZ2xMemxPa1gwdUlYTGhPRXFNdkE?oc=5",
         "source": "WorldTempus",
         "published": "Wed, 02 Sep 2026 07:00:00 GMT"
-      },
-      {
-        "title": "Swatch : comment un homme et une montre en plastique ont sauvé l’horlogerie suisse",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS295TjlGVmhDTGMtNlN0UmJ3SUlfNU1HcnQ5SVZJdE8zSjNOa2NNS0pjUWNSS0VlU0VNYTBLZ1dHclFVbkxoQVl4azhWMU5pT0VxZnhLWFpSNmdFZ3NRSDdfeVM4R3BveTZrUUZHaG1Pek9tZGV1bVM4aW1XSU1qZmVXVDZva0g2T0NjT29jc2hVREJkZEZqZHlETk5Wek9KVXVmQWhZSlp1U0RJd2NoSzU1Q2ZkYnlVS19aUA?oc=5",
-        "source": "Le Figaro",
-        "published": "Tue, 01 Dec 2026 10:30:00 GMT"
       },
       {
         "title": "Changements à la direction de La Joux-Perret",
@@ -99,15 +93,15 @@
         "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMW43Z09SV3FFSDIzNzBYcklLLU1XQ1BiUWkxUEFYZWd3el9GUV9IRlRRdXZKMnhfSFY0N01mTHB6M3R1b09KTDhVRWxIaVltYjJUdTJQTGNfdVI5RlFvSllTcTdzcWJCajdOaDlvRkt5TW8xOU1zRE9HSkxoZ3RfNnRzazVjdw?oc=5",
         "source": "L'Officiel FRANCE",
         "published": "Mon, 28 Sep 2026 07:00:00 GMT"
+      },
+      {
+        "title": "Julien Tornare, CEO de Hublot: «Hublot va rééquilibrer ses investissements»",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNTJNX0lCR2hUcWZyQ2NsY1JnU3lPdEs1azVmY1ZtSTlWLVpVMGJVR0ZhUHQtVGR0Y1NQYWZWclVxX3drSGp1Mm93Z202MXNKWTlQQTloTmp0SGNnQ3VjQzFjc1lSaEJMQ1E3XzVhSWRHZ09RVzkzXzNsa1M2RnJjVnlLMEtEZU56WS1nUnl6SlF1M0RWWGQ3N0VRSjY4dWJ0UDk4?oc=5",
+        "source": "Luxury Tribune",
+        "published": "Thu, 15 Jan 2026 08:00:00 GMT"
       }
     ],
     "Sciences & Technologies": [
-      {
-        "title": "Dassault confirme que son avion spatial sera bien pensé pour le vol habité",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQllVWVlSZklVd1RhSDFTbUJJTUQ2eW1IZVZyb1FBSmF1dnZDRDBaX1FZcHVZVTExcHBCeUNXejdRLXRXOVRLQ19IdlBnaHA0aFJKclpsalI0TzJmZVVqN1lLUWM2Szdzc0RRSzZsSE85WDJPUFNwV1FWQ3RCNmpjUFBmanJoSG5PSV9abEFzN0lyMHBvUlBfemt2V3cxcDBpM2ZjVEhrM0ozVUQyRmg2MEt1VF84cElzOWYtbFR1aXp0cnljM1pNTnB0Y00?oc=5",
-        "source": "Science et vie",
-        "published": "Mon, 21 Sep 2026 07:00:00 GMT"
-      },
       {
         "title": "L'avion spatial militaire ultra-secret de la Chine a été photographié par un satellite américain : un cliché déclassifié par le Pentagone",
         "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZGdZb3FtTFViYzZDR3I1SmpjSURmeThpU05fcGt5LXB5LV8wTDI2ODVMeXdCY2k4cG9yZldBSmp6TkcteHVfSmdSSzhIcWVlWnJPRHF3Q3Z1Qk1tSkw1aDRWNzN4RXkzQVVKUHl4am1ha1pfc3B5X0J2VGk0Q1JQcjNjR1BoTFplVE1CZks2Y0NMZ19TaGpZSWxmcENqcWtSX1AzQURfY0hTMzNXRDc5T3ZJRDI4SThZZFg1b3ZqRW14eVZSWTlYbFFIWEN4V05wemh2ZEF3dnY4WFRCZWl0NQ?oc=5",
@@ -127,66 +121,42 @@
         "published": "Fri, 10 Apr 2026 07:00:00 GMT"
       },
       {
-        "title": "Vortex, la mini-navette de Dassault Aviation pour la nouvelle ère spatiale qui s'ouvre",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNX2c5SF83M1k0bjcwU2FWZ1NoYVNqM0d5N3RzTVhwekpHRkJGejg5MEZIdmRCbnFkbGRkR05nTV9vZjJFc2ttRTNWWmdKaVcxVWt0NW8waThmZ1pocGt0WUllY2xEUUg2RmRRWUNWcHoxOXJRQWZPbmU5TEF0MXFETHZQYjhsd1hOekkyWU1KZnBCaDhtQ0FIYkJNXzc1U1F5bVRJOW5zMWx4S2Z0RmJYQnN6WmJEQmtSQ0g2d1dMd1BHU2NyTW9JSjJHenVIejQwWEItZFdEZ1NQaGRyaC1kTw?oc=5",
-        "source": "Futura, le média qui explore le monde",
-        "published": "Wed, 29 Apr 2026 07:00:00 GMT"
-      },
-      {
         "title": "En microgravité, des cubes de graphène propulsés par laser ouvrent la voie à une propulsion spatiale sans carburant",
         "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNjhIOXV3aHJWc2lJLXdENE5NRmNUVWpPelVBaktEMFRkb3c3NkZlY1RSWklSWHBseGpSNDhrSmY3TWJjNDhQV1BlYWVVT1JuS1JVZFV3dUNFcm5iLXVveVZ0YjJKbWZETFBZbXBqRU5pZWVWX1F5TjBUWDBGdVhCS0JKSFhUS1FkYllsY3VtYVBnS0dMVEU3WkRCX0FET0hUNVVPVlEydmszTkpUZnlHWWYtWEJKZUhtSkJJVk41WXdDa2l6dEd1WTBUT3o5eXJnME1LYXlYMWtyQUJwUmQ1amttWGc3cFB4a2FiZnlsSF9Cc09VWlZ2X1N6WTFlV2dfMmc?oc=5",
         "source": "Science et vie",
         "published": "Tue, 14 Apr 2026 07:00:00 GMT"
       },
       {
-        "title": "Le Pentagone et la DIA dévoilent des détails jusqu'ici invisibles du mystérieux avion spatial de la Chine, le « dragon divin »",
-        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOR19ZUHhhYzM1ZkZaTEF0eWNPTTRuYTlaX2NiRTNKQ2lJdVAwU1UyMXh6TVpSSjd1Z3hnV3dRWF9NMXdFbnV3ckJIY1YxNDE4UmVSQjlVcmtqZmJUUE54ajhEQkM4ODFkWnRpNGJiZGE1M2tWclhqZUtRNVRobVdCQ2lmWHVwMDg4Skx4T3ZOQUptVUpMSTV2WllMQnhUeEdMYmZnTUdPbEpocHkwREQwZWJkelhVdWJSNzVQakVjd3Y2V2g0S0I1RGRRNWNQWW0wVjdZZ0lpYjM4R0o5ejZMU1B3dzZQLVhGWmthdE1LVFU0YWlBU3ZUS2Qzc0FIdw?oc=5",
+        "title": "Vortex, la mini-navette de Dassault Aviation pour la nouvelle ère spatiale qui s'ouvre",
+        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNX2c5SF83M1k0bjcwU2FWZ1NoYVNqM0d5N3RzTVhwekpHRkJGejg5MEZIdmRCbnFkbGRkR05nTV9vZjJFc2ttRTNWWmdKaVcxVWt0NW8waThmZ1pocGt0WUllY2xEUUg2RmRRWUNWcHoxOXJRQWZPbmU5TEF0MXFETHZQYjhsd1hOekkyWU1KZnBCaDhtQ0FIYkJNXzc1U1F5bVRJOW5zMWx4S2Z0RmJYQnN6WmJEQmtSQ0g2d1dMd1BHU2NyTW9JSjJHenVIejQwWEItZFdEZ1NQaGRyaC1kTw?oc=5",
         "source": "Futura, le média qui explore le monde",
-        "published": "Wed, 28 Oct 2026 07:00:00 GMT"
+        "published": "Wed, 29 Apr 2026 07:00:00 GMT"
       },
       {
         "title": "Vaisseaux-mères et chasseurs spatiaux : la Chine officialise son incroyable projet Nantianmen !",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ282QmNiQ0J2c0p5NnJSbXc2TW1qQmtoRDdvWHVaNi1aUkNya01QZ2RjZFdaaWRlY2ZUaDVJUnI2Z0tyb1BmTUd6VnBEcENyY25VOWM3c1c3ZVUtSjFXVVB5dHFKOVVCZk5ncEoyUUFiaGVUeWE1RXJ6NTBaSlBTVnZvMTVxaUdTVW1GbVlYV1ZLSjdpZmZYamxMdFJ0WVh2ek9J0gGoAUFVX3lxTE51UlF4Ui1mVFIyNFAzNHVUaGNkNEJMT3BkVWRaRmpHQ0U3N1JwczVhcktFdnBrR3drZHdjN2ZUVlFVal9BVjZkM2V4WGZFVEN3X2dqaHd4QUdteUdBM0VfZlBrN241Vk5oX3JvbXNwbS1qU0k0SUZKdk5iMTBBZGpObHdMRmh1V250aEIwdDRIYVZPNlgtQzYwZ1llUVpfakVGQXA1S3Nycw?oc=5",
         "source": "Génération NT",
         "published": "Sat, 17 Jan 2026 08:00:00 GMT"
+      },
+      {
+        "title": "2,6 Gbit/s en plein vol : l’incroyable prouesse européenne au-dessus de Nîmes",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOFA4d2NmNHd2SUl5OTZZOHpjOHRoQ3ZTa0loaTZRVDJUbFhZVzktVDJOV2FWSkIzRnN0UEp5SkJnSjlWMnpWUy1HVkVMMW9vb2FJaThmVmFlZHRyUnliSVNETExHQzk0RmFycXowS1k1Nl90UU5meXpXM21LOGQxeFgybGw2MzdQN1VidE1zdlNWQ3VSUlVGQUh6WkRfa2szSElsMjZGeUM2T2ZFUWh3QzdKN0xLNVk?oc=5",
+        "source": "Numerama",
+        "published": "Thu, 26 Feb 2026 08:00:00 GMT"
+      },
+      {
+        "title": "Succès historique : l'ESA et la NASA testent la liaison",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOU8xejV5aTdfTjZYV3RNekJLTndzcWdtMVVLa3VaWVFhdlU1Z0hyZWpRbENGMFJ1UHUzVDNpSF9nUDA0ZkVUTjVpN0N1OW1PaTBzLWVTN2s2LTNfSk5zNk5jMzdjYXB4OE0tbmlJUHNOMnZxaXNYdm9PQ2JyQ3pHMGdLNGZ5eVpVOFFFWThIdXJsRlV4dEZ4eExxWGgzblpJNm1QSzhrMFJXT0J0UGZKQXRiQ1lvODltbmc?oc=5",
+        "source": "KarloBag.eu",
+        "published": "Thu, 28 Aug 2025 07:00:00 GMT"
       }
     ],
     "Économie": [
-      {
-        "title": "Entre incertitudes et tensions, l’économie suisse ralentit dans un contexte international dégradé",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSkxaSmZRMjkycW9QdUlRblNBdmd2TmJWdG9GTlp5b3hmVWdCM0luUTlTa2JOOUYyOFo0QjRBbUlmZExQMjRqeWJld01xYU4zM0FEakFNQzlzV09NWmF2MDlXdXFoZHI5cExKT1RlbHJnSTlQU0N4OVNCOTVXd2VTMlJBd2wxX3NWaUVTZmQ3VFlWMURYM19iTXJTaUR5Y3RtWXVmNFQyYktYVzNiVkI5cWFZNUZKaFE0dHRIR1FsMjMwVDhEcV9r?oc=5",
-        "source": "Le Temps",
-        "published": "Fri, 19 Jun 2026 07:00:00 GMT"
-      },
       {
         "title": "La Suisse, une petite nation au cœur du commerce mondial",
         "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUlpGalEzOVRXeFRiM0ttRVZ1YUcyQlRjczJLQ3lVZHI0SFZ4czViNy1VRTZ0WUNYSHlkLVM4ejJ3bzRmUEVUZkNFRUJmT2lja1gzTGJCbDJlWjY5UWRKTlhjcFVmRk8ycnVXWWdRQm9sSkF6MzRjcjdQbm1ISXR3UWxmVXlRdE9feEdtQW1BME9ueVl1Q2JpWGRjYnRDbG84YUxqeEhXZ1AtRG1WelhPSHFvYm1Zc09zRzFPcw?oc=5",
         "source": "SWI swissinfo.ch",
         "published": "Tue, 20 Oct 2026 07:00:00 GMT"
-      },
-      {
-        "title": "Les entreprises exportatrices sont les moteurs de la productivité suisse",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLXZmdXRxMGU5VlFXSlVKTml3RTJ3NzhtTExMQWVqSWJxRjE1TUZYTk13OU9NSVA3NTU2dGExQ2lIWXlqSlBpZjVwZnZqNW84cU9JRjVjX1lIN3J6Z3RUMmhleXZiZTVONW1GV09kM0c4Zkh3b0Jaa1lNQjA4VE11Z1lBX19DTGkyV0Y0TC1FVnFiaS1HVGhqSm1DRE1LbHBGVUhSSmM4ZEpxZkxhZ0pUaWpYcEU?oc=5",
-        "source": "Economiesuisse",
-        "published": "Thu, 19 Mar 2026 07:00:00 GMT"
-      },
-      {
-        "title": "Ce plan socialiste pour soutenir l'économie suisse est rejeté",
-        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMEd2RVdVbUpmZTBXVjNEc2Z5dDN3X3h4N2d2OTJXdGZpQVVDQzFfSnZZazFVZE9DMXhrdGRnZVJKNnAzdzh5cm9vb3EyUVF4Yk4tRDlVZ04zZzdzbTdCRndNNlpOYmhxME91V3F4Qm5lYkpNTHNFOGFLdU1OZHhwNkRoQjVCbmZJOTh0MlJmc1Z3WURBWjV0RzF2VnYtVFhOdGNGZEdtNzlsMVMtOFZfWEJsWE4?oc=5",
-        "source": "Watson",
-        "published": "Fri, 21 Aug 2026 07:00:00 GMT"
-      },
-      {
-        "title": "Dans un contexte de crise à l’international, l'économie vaudoise marche au ralenti",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jZHJwMlhmYmRMcHNIZ0xKcDRrMGlieUNCcnJkNDZHcHVvcE9lLWhoUTNqeGxkVkRIQmJ5Ui1yMjlhc2MzYWxUT1ZpbEVLNDcxTXBrRkFHdG5JTGN3QjNPZ0VjUkhsYjFGMVMyc042YTVHRlNycW84YXhETGJKdw?oc=5",
-        "source": "24 Heures",
-        "published": "Tue, 28 Apr 2026 07:00:00 GMT"
-      },
-      {
-        "title": "Ce que pèse vraiment l’industrie suisse de l’armement",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdWp2UFl2ODUtbmE1TjZRbDZIN29qRk1QS0llU0tWVGNzWGM4OFp0RnhxUlhfeUpiVXI0UDhQSElfZjdnQkk0MXMtUXQzZ19nNWVkWXlpdGwxVkdlVnpHQTl1RjdpMUJTR1pkLW1jUWUxbFJvTVh5LXlsODVnUnpTWVYwUXNkY0U3RElSTW1wclM0cTNXbWpwelU0eWNYcElCUmdObWh4OA?oc=5",
-        "source": "SWI swissinfo.ch",
-        "published": "Thu, 29 Oct 2026 07:00:00 GMT"
       },
       {
         "title": "Emmenée par l’industrie pharmaceutique, l’économie suisse a pressé sur l’accélérateur ce printemps",
@@ -195,10 +165,40 @@
         "published": "Thu, 03 Sep 2026 07:00:00 GMT"
       },
       {
+        "title": "Ce plan socialiste pour soutenir l'économie suisse est rejeté",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMEd2RVdVbUpmZTBXVjNEc2Z5dDN3X3h4N2d2OTJXdGZpQVVDQzFfSnZZazFVZE9DMXhrdGRnZVJKNnAzdzh5cm9vb3EyUVF4Yk4tRDlVZ04zZzdzbTdCRndNNlpOYmhxME91V3F4Qm5lYkpNTHNFOGFLdU1OZHhwNkRoQjVCbmZJOTh0MlJmc1Z3WURBWjV0RzF2VnYtVFhOdGNGZEdtNzlsMVMtOFZfWEJsWE4?oc=5",
+        "source": "Watson",
+        "published": "Fri, 21 Aug 2026 07:00:00 GMT"
+      },
+      {
+        "title": "Ce que pèse vraiment l’industrie suisse de l’armement",
+        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdWp2UFl2ODUtbmE1TjZRbDZIN29qRk1QS0llU0tWVGNzWGM4OFp0RnhxUlhfeUpiVXI0UDhQSElfZjdnQkk0MXMtUXQzZ19nNWVkWXlpdGwxVkdlVnpHQTl1RjdpMUJTR1pkLW1jUWUxbFJvTVh5LXlsODVnUnpTWVYwUXNkY0U3RElSTW1wclM0cTNXbWpwelU0eWNYcElCUmdObWh4OA?oc=5",
+        "source": "SWI swissinfo.ch",
+        "published": "Thu, 29 Oct 2026 07:00:00 GMT"
+      },
+      {
+        "title": "Entre incertitudes et tensions, l’économie suisse ralentit dans un contexte international dégradé",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSkxaSmZRMjkycW9QdUlRblNBdmd2TmJWdG9GTlp5b3hmVWdCM0luUTlTa2JOOUYyOFo0QjRBbUlmZExQMjRqeWJld01xYU4zM0FEakFNQzlzV09NWmF2MDlXdXFoZHI5cExKT1RlbHJnSTlQU0N4OVNCOTVXd2VTMlJBd2wxX3NWaUVTZmQ3VFlWMURYM19iTXJTaUR5Y3RtWXVmNFQyYktYVzNiVkI5cWFZNUZKaFE0dHRIR1FsMjMwVDhEcV9r?oc=5",
+        "source": "Le Temps",
+        "published": "Fri, 19 Jun 2026 07:00:00 GMT"
+      },
+      {
+        "title": "«La Suisse porte une responsabilité particulière lorsqu’elle exporte des armes»",
+        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSWo3SEtkUzg5X0gzZDJnUlQ5eGRyVnpmTTg4bE9kVndLd2dnVnRwYW9WVThTWWtMcUNWT1JjaHMwWmRuLWwzOXd6RFpEbXFpQ3RPTXRpaTdxVnlqMFdTbGhWOC1kTGJfRktuTC01aUxMc0J2emFPYjZGZXlvdkVPc0ozUDYxRUZ6UEh0YUhfSm5BdUtEZWdCVHo3aC1nWG5RbXhnaVFoN2RhQmc1ck1oWDE5aENpMWpKWFAxZHI5ZTR4WG1BNjd4VzZjQ2R5RUU?oc=5",
+        "source": "SWI swissinfo.ch",
+        "published": "Thu, 22 Oct 2026 07:00:00 GMT"
+      },
+      {
         "title": "«Nous ne pouvons plus rester les bras croisés»: le franc suisse a un problème",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUXVROVY4dklybDdaZUpyN3lrNzJsclhfS0pYWTlvNmtRbEVNSEQ4UWpuaUpBajRTSWVVRk1HaTl1S0RMQjRFcXlna05zSWpyaFpFcDRoLWJKcHotM2tweVdidGM0WThoRG8ydGJXUVl5Y0xyWU05QmhBajBPWnhJYjB2REJ5NldCdnZQV0ZETThKOERubUFXNlY2UW1IMW9vRDdUcWp2UkpsaWxySnJDeXNsSk8?oc=5",
         "source": "Watson",
         "published": "Sat, 04 Jul 2026 07:00:00 GMT"
+      },
+      {
+        "title": "« On met un pied de plus à l’international » : leader de la location d’engins de levage, l’entreprise lot-et-garonnaise Acces Industrie investit en Suisse",
+        "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQYWpqdnpGanJ2N3g2ak5YSVNIQURocFY4ZzlzMjJkVHpEcXBNN0FteUItUVRGXzktNG1DVlYxb2RGX1Z4dVFJbUhkZUJWaGlhTlNYako5S05yTFVxeFk4Wk9WWEJUQllIUHREZWN0Q3pmaE9KNzRYMU1DYk9GeEZwYnhmVGkxdDc1aTFhMF9qbGE2SmxoZTZrV2FBWFowclU4TDVrRlRHYzEwcWRuOFVRTFo0dGhKTEc1NnlrZUFtMTEyeldBXzVDOFhXRWw3dE5CeGxRVjdsV05UbHN3RFZuOVRWR2FKQmhpRjdrNDV6NnJuOVVMZ2VHbk01Wl96TVFVVXVHcVlGOVRTLWFhSWJ5SlpObTlwVVFjSC05WWhtbkdyay0xbmgtMWlxQmh5UQ?oc=5",
+        "source": "Sud Ouest",
+        "published": "Thu, 08 Oct 2026 07:00:00 GMT"
       }
     ]
   },
