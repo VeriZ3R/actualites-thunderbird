@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T15:14:49+00:00",
+  "updated": "2026-12-08T04:59:50+00:00",
   "categories": {
     "Suisse & Monde": [
       {
@@ -15,12 +15,6 @@
         "published": "Thu, 03 Dec 2026 16:28:00 GMT"
       },
       {
-        "title": "Journée internationale des locataires",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NTXQzTktpRXRKSFcwU2NiUTctb0Z2cXFfU05VcUctOXhPRXZNYTdNMkVuN3JVS0E1c2tXQ3lZQ0I4YjNtZ1JUQkRCMUY2M0ZqYURpbm1wcV9CdGhULS1GQW0zYXdnOGlrczNxRUZ6SzE3UUxq?oc=5",
-        "source": "ASLOCA",
-        "published": "Mon, 05 Oct 2026 07:00:00 GMT"
-      },
-      {
         "title": "La Genève internationale a besoin d’une Suisse neutre",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUzNYTE9la25jMzA5Zk1JbXA0eDRsSjBxcXlDZkRIR2FLTWZjNUUtTTJJUWZ1aERNWUtfaW1MZFdNSXBkcm9ma3czUk1OVmt5Y3lOX1dOdmdlYnREZDNmeURzdjgtMXJ0MHA4Z2lkRW5XUDJXMUwzVWxwbGQyX0tmdGxKZTBtTHdvc1VrNlFWVVptbjJiSXk2QVYzc1dvSUVDTlpZb01CQ1FKUGc?oc=5",
         "source": "UDC Suisse",
@@ -33,22 +27,28 @@
         "published": "Sat, 21 Nov 2026 08:00:00 GMT"
       },
       {
+        "title": "La fusillade d’Aarau, un drame local à la résonance internationale",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR0VHOUxhcGh6Z0MySnc1dk53WWZ0eF9STmFPd1lDVThqVWhZNVZHLUNDRmNRRWJhcl9acDMweHVfNlNqNnNBT0NXZkhvX0ExYnlNV1JsYXBETXBILVBDZVk4bTNlOXlGU3pyRUNlMzVnWXBKME5BZ3FvVmZadmxWWlpOQUttMkhKLUszVmp2UnhoUktIalBKQ3VyWnljQmZi?oc=5",
+        "source": "Le Temps",
+        "published": "Wed, 02 Sep 2026 07:00:00 GMT"
+      },
+      {
         "title": "Israël, Starlink, Ebola et Suisse : les informations de la nuit",
         "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcEpaVFBtcFNubzRRSUNTYlhhWTVKQXBWY1dPeFVTWjlNWDNnblBwX3JXdGlHNDhSWTdfYXdacndxSFp0MWxhTTBjLW1WQVhzenV1cnJzY2lfaTFvaEJVWm5UTFh6ckJpUEQyWDcxVzI1ejlYQ3BwbVVMcUhZVHhWTkFRN3FLT1ZYRG92dVBHX3RmX19zek5ySHM3ZTM1VDh4RFNENGZlV3V5aEdHdE4wR3FqWGQ2N3V4SHc3ZFpjUl9NcjZhRGFMUmpzZW13clo1eGxr?oc=5",
         "source": "Courrier international",
         "published": "Mon, 30 Nov 2026 04:57:32 GMT"
       },
       {
-        "title": "Cette ex-diplomate de l'ONU tire la sonnette d'alarme sur l'avenir de la Genève internationale",
-        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRFV5Uk04NlkyMjZ3NV9ybERINVBEY2toLVdORU0yaWdxQXpYTVk2UnF6RnVxSGJmRmJjdFRZWlVvaVJhWlZWNHlqbEdIRkNWUU1kMkdqbjN1MHJGcE1HN1hwVlNqUnpDUHJOd1dlQlFDQ3hyZUx0WU05eWxfaFpuU19CMUZPdWFMYlowN0MtYnlOQjRF?oc=5",
-        "source": "Tribune de Genève",
-        "published": "Mon, 29 Jun 2026 07:00:00 GMT"
-      },
-      {
         "title": "Suisse-Algérie ambiance",
         "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ZTVZpc0FPSGdjWGF1Nk1DcEJfUEh0WThzS3IzSk8zbW1fdTh0cGhGTXpNRGwwbzhpZVVEQmZHNFVyUWhITWRXWXU2eUlVMVoxUzRuNzhKU0RTOVNXcTdpNFpPZWo5dU9NTl9Sc1QxdzA0X29abGc?oc=5",
         "source": "Le Nouvelliste",
         "published": "Tue, 07 Jul 2026 00:36:55 GMT"
+      },
+      {
+        "title": "VIDÉO. Suisse: la neutralité remise en question",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUlpMN0dqVldaOGc1ZW1icTdfSzl4eGI4emxPeTgwSEtsMFRuZWdpcFVHa0hlNGd1ek0wQ0lWMkVYQmR3OVBTaUhRZk5MaXJHUUY2c1dvSjFiSG9sOXNjQlhtUEZwb1RUSWd2TloxY3JPbkR3RlVUWlZ4bTFfY1h2Y00zbmJObFM4NTZGSk1QbkFCeGhJZW1FSVdodnludGdCLXc?oc=5",
+        "source": "tv5monde",
+        "published": "Sun, 29 Nov 2026 19:18:05 GMT"
       }
     ],
     "Horlogerie": [
@@ -77,6 +77,12 @@
         "published": "Sun, 22 Mar 2026 12:52:59 GMT"
       },
       {
+        "title": "Swatch : comment un homme et une montre en plastique ont sauvé l’horlogerie suisse",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQS295TjlGVmhDTGMtNlN0UmJ3SUlfNU1HcnQ5SVZJdE8zSjNOa2NNS0pjUWNSS0VlU0VNYTBLZ1dHclFVbkxoQVl4azhWMU5pT0VxZnhLWFpSNmdFZ3NRSDdfeVM4R3BveTZrUUZHaG1Pek9tZGV1bVM4aW1XSU1qZmVXVDZva0g2T0NjT29jc2hVREJkZEZqZHlETk5Wek9KVXVmQWhZSlp1U0RJd2NoSzU1Q2ZkYnlVS19aUA?oc=5",
+        "source": "Le Figaro",
+        "published": "Tue, 01 Dec 2026 10:30:00 GMT"
+      },
+      {
         "title": "Horlogerie : les musées-boutiques à découvrir cet été",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNWdzS3o4WlNJWHptbmhDMG8xMElSbl90eFVnYkhFSnAtY3UxMHRhYXFYaURtaGVrWjFhaHIxYnFHa285a2d1Z2VuZlUzSWQ0VzE3dEl5OElNVlpMcWNBemJYVVN4LWtxMmV3bXJ3bmlvN01sbjQwQWVrMTFJZ2g3R3JDZzdrRXBCNkhzaVpvOUkyVkEtV1hkNEQ4Q3bSAaIBQVVfeXFMT2VNUzFRX0hPcVI2RXBKS1g5YzZDZDJYYVRxS2xhSWxYMkotRFNYMHF5aHhmSkN1azNkME0tVDdicVVKdzZ6UEMwQ3dKaUhYcGMxaFROUXgzVEZSU1dwa2xqYjVvTGxQQXZYMllfVWQwM1BsY2hUZkF4bF9SaWxpamhWeHZmSW5GQm9qRE1BMEZfb3JybGpXZ2kzTEtuUTVaS3dn?oc=5",
         "source": "Journal du Luxe",
@@ -93,12 +99,6 @@
         "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMW43Z09SV3FFSDIzNzBYcklLLU1XQ1BiUWkxUEFYZWd3el9GUV9IRlRRdXZKMnhfSFY0N01mTHB6M3R1b09KTDhVRWxIaVltYjJUdTJQTGNfdVI5RlFvSllTcTdzcWJCajdOaDlvRkt5TW8xOU1zRE9HSkxoZ3RfNnRzazVjdw?oc=5",
         "source": "L'Officiel FRANCE",
         "published": "Mon, 28 Sep 2026 07:00:00 GMT"
-      },
-      {
-        "title": "Julien Tornare, CEO de Hublot: «Hublot va rééquilibrer ses investissements»",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNTJNX0lCR2hUcWZyQ2NsY1JnU3lPdEs1azVmY1ZtSTlWLVpVMGJVR0ZhUHQtVGR0Y1NQYWZWclVxX3drSGp1Mm93Z202MXNKWTlQQTloTmp0SGNnQ3VjQzFjc1lSaEJMQ1E3XzVhSWRHZ09RVzkzXzNsa1M2RnJjVnlLMEtEZU56WS1nUnl6SlF1M0RWWGQ3N0VRSjY4dWJ0UDk4?oc=5",
-        "source": "Luxury Tribune",
-        "published": "Thu, 15 Jan 2026 08:00:00 GMT"
       }
     ],
     "Sciences & Technologies": [
@@ -133,22 +133,22 @@
         "published": "Wed, 29 Apr 2026 07:00:00 GMT"
       },
       {
-        "title": "Vaisseaux-mères et chasseurs spatiaux : la Chine officialise son incroyable projet Nantianmen !",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ282QmNiQ0J2c0p5NnJSbXc2TW1qQmtoRDdvWHVaNi1aUkNya01QZ2RjZFdaaWRlY2ZUaDVJUnI2Z0tyb1BmTUd6VnBEcENyY25VOWM3c1c3ZVUtSjFXVVB5dHFKOVVCZk5ncEoyUUFiaGVUeWE1RXJ6NTBaSlBTVnZvMTVxaUdTVW1GbVlYV1ZLSjdpZmZYamxMdFJ0WVh2ek9J0gGoAUFVX3lxTE51UlF4Ui1mVFIyNFAzNHVUaGNkNEJMT3BkVWRaRmpHQ0U3N1JwczVhcktFdnBrR3drZHdjN2ZUVlFVal9BVjZkM2V4WGZFVEN3X2dqaHd4QUdteUdBM0VfZlBrN241Vk5oX3JvbXNwbS1qU0k0SUZKdk5iMTBBZGpObHdMRmh1V250aEIwdDRIYVZPNlgtQzYwZ1llUVpfakVGQXA1S3Nycw?oc=5",
-        "source": "Génération NT",
-        "published": "Sat, 17 Jan 2026 08:00:00 GMT"
-      },
-      {
-        "title": "2,6 Gbit/s en plein vol : l’incroyable prouesse européenne au-dessus de Nîmes",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOFA4d2NmNHd2SUl5OTZZOHpjOHRoQ3ZTa0loaTZRVDJUbFhZVzktVDJOV2FWSkIzRnN0UEp5SkJnSjlWMnpWUy1HVkVMMW9vb2FJaThmVmFlZHRyUnliSVNETExHQzk0RmFycXowS1k1Nl90UU5meXpXM21LOGQxeFgybGw2MzdQN1VidE1zdlNWQ3VSUlVGQUh6WkRfa2szSElsMjZGeUM2T2ZFUWh3QzdKN0xLNVk?oc=5",
-        "source": "Numerama",
-        "published": "Thu, 26 Feb 2026 08:00:00 GMT"
+        "title": "Un rover à quatre roues et deux bras: la Chine mise sur un robot inédit pour la Lune",
+        "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTy0yWHZwVHJtdjdHTjk3T2JHSEZJOEV3TGl1bVFwMjFHOVVnMTFuMnpYaE1zMHBCSTc0c1prbTJ2TTFVNlNPRUFLN0tPSlR6TnRsb0hPdk44U1RxT1lMalhQby1WXzg0d3l2TG43bGM0M0FlWjBMWVYzOTZJU0twSktoVW9FMHlRQmVTNGVmMkEwTWlwQ2xmVVBhb24yY0ZWMDBEQjc0NldtM0NVUUlv?oc=5",
+        "source": "magazine GEO",
+        "published": "Tue, 12 May 2026 07:00:00 GMT"
       },
       {
         "title": "Succès historique : l'ESA et la NASA testent la liaison",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOU8xejV5aTdfTjZYV3RNekJLTndzcWdtMVVLa3VaWVFhdlU1Z0hyZWpRbENGMFJ1UHUzVDNpSF9nUDA0ZkVUTjVpN0N1OW1PaTBzLWVTN2s2LTNfSk5zNk5jMzdjYXB4OE0tbmlJUHNOMnZxaXNYdm9PQ2JyQ3pHMGdLNGZ5eVpVOFFFWThIdXJsRlV4dEZ4eExxWGgzblpJNm1QSzhrMFJXT0J0UGZKQXRiQ1lvODltbmc?oc=5",
         "source": "KarloBag.eu",
         "published": "Thu, 28 Aug 2025 07:00:00 GMT"
+      },
+      {
+        "title": "Vaisseaux-mères et chasseurs spatiaux : la Chine officialise son incroyable projet Nantianmen !",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ282QmNiQ0J2c0p5NnJSbXc2TW1qQmtoRDdvWHVaNi1aUkNya01QZ2RjZFdaaWRlY2ZUaDVJUnI2Z0tyb1BmTUd6VnBEcENyY25VOWM3c1c3ZVUtSjFXVVB5dHFKOVVCZk5ncEoyUUFiaGVUeWE1RXJ6NTBaSlBTVnZvMTVxaUdTVW1GbVlYV1ZLSjdpZmZYamxMdFJ0WVh2ek9J0gGoAUFVX3lxTE51UlF4Ui1mVFIyNFAzNHVUaGNkNEJMT3BkVWRaRmpHQ0U3N1JwczVhcktFdnBrR3drZHdjN2ZUVlFVal9BVjZkM2V4WGZFVEN3X2dqaHd4QUdteUdBM0VfZlBrN241Vk5oX3JvbXNwbS1qU0k0SUZKdk5iMTBBZGpObHdMRmh1V250aEIwdDRIYVZPNlgtQzYwZ1llUVpfakVGQXA1S3Nycw?oc=5",
+        "source": "Génération NT",
+        "published": "Sat, 17 Jan 2026 08:00:00 GMT"
       }
     ],
     "Économie": [
@@ -183,6 +183,12 @@
         "published": "Fri, 19 Jun 2026 07:00:00 GMT"
       },
       {
+        "title": "Suisse - Veille économique et financière du 5 au 10 septembre",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSzZ3d0lVOC1na0NmN0xzdHNTR1NfRjI0Y2FockE2elpVQnQ5dVlIbV9vQ1NEOHY3VDlFa1htTC1vTmxCNkp6MkRSRk9Dbk1HT29XWFdBSlVtT2tObl9XaVZNQVRTeXpUSUN5RV96NzZTa19wVWVGXzFBaktlY3NzYUdKb3hWdnNPOHVFSWUtNEx2UFVBOEppU3F2a2IwSlhKdnBIemVxN0hZRmJKV3EtaWlPOXE1UQ?oc=5",
+        "source": "economie.gouv.fr",
+        "published": "Fri, 11 Sep 2026 07:00:00 GMT"
+      },
+      {
         "title": "«La Suisse porte une responsabilité particulière lorsqu’elle exporte des armes»",
         "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSWo3SEtkUzg5X0gzZDJnUlQ5eGRyVnpmTTg4bE9kVndLd2dnVnRwYW9WVThTWWtMcUNWT1JjaHMwWmRuLWwzOXd6RFpEbXFpQ3RPTXRpaTdxVnlqMFdTbGhWOC1kTGJfRktuTC01aUxMc0J2emFPYjZGZXlvdkVPc0ozUDYxRUZ6UEh0YUhfSm5BdUtEZWdCVHo3aC1nWG5RbXhnaVFoN2RhQmc1ck1oWDE5aENpMWpKWFAxZHI5ZTR4WG1BNjd4VzZjQ2R5RUU?oc=5",
         "source": "SWI swissinfo.ch",
@@ -193,12 +199,6 @@
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUXVROVY4dklybDdaZUpyN3lrNzJsclhfS0pYWTlvNmtRbEVNSEQ4UWpuaUpBajRTSWVVRk1HaTl1S0RMQjRFcXlna05zSWpyaFpFcDRoLWJKcHotM2tweVdidGM0WThoRG8ydGJXUVl5Y0xyWU05QmhBajBPWnhJYjB2REJ5NldCdnZQV0ZETThKOERubUFXNlY2UW1IMW9vRDdUcWp2UkpsaWxySnJDeXNsSk8?oc=5",
         "source": "Watson",
         "published": "Sat, 04 Jul 2026 07:00:00 GMT"
-      },
-      {
-        "title": "« On met un pied de plus à l’international » : leader de la location d’engins de levage, l’entreprise lot-et-garonnaise Acces Industrie investit en Suisse",
-        "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQYWpqdnpGanJ2N3g2ak5YSVNIQURocFY4ZzlzMjJkVHpEcXBNN0FteUItUVRGXzktNG1DVlYxb2RGX1Z4dVFJbUhkZUJWaGlhTlNYako5S05yTFVxeFk4Wk9WWEJUQllIUHREZWN0Q3pmaE9KNzRYMU1DYk9GeEZwYnhmVGkxdDc1aTFhMF9qbGE2SmxoZTZrV2FBWFowclU4TDVrRlRHYzEwcWRuOFVRTFo0dGhKTEc1NnlrZUFtMTEyeldBXzVDOFhXRWw3dE5CeGxRVjdsV05UbHN3RFZuOVRWR2FKQmhpRjdrNDV6NnJuOVVMZ2VHbk01Wl96TVFVVXVHcVlGOVRTLWFhSWJ5SlpObTlwVVFjSC05WWhtbkdyay0xbmgtMWlxQmh5UQ?oc=5",
-        "source": "Sud Ouest",
-        "published": "Thu, 08 Oct 2026 07:00:00 GMT"
       }
     ]
   },
