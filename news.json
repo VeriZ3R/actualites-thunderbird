@@ -1,24 +1,12 @@
 {
-  "updated": "2026-12-08T18:18:15+00:00",
+  "updated": "2026-12-09T04:45:29+00:00",
   "categories": {
     "Suisse & Monde": [
-      {
-        "title": "Drame de Crans-Montana, actualité internationale... Guy Parmelin s'entretiendra avec Giorgia Meloni et Sergio Mattarella",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQY2FENFRnSlhKOXZyUUxycklTd01kc25EMDhKYjhsUFBVVG9sNjlsS0hiLW93WkxfVE1Od29tVW16VnpwaDNBTXFzYVlPUEZ6ZF9yUy1nakdZenZnOXhnT2tQVDM0ZTZQVVVPRUFLOW5PYzUxY3NPWG1UMk5iU0dod2lKYlFXcTF4eFRJT0Nuc1B4dTdjbFBvZ1FqLUxXck1ielNYZ3d0NmY4RklYc0pqd2ZlMnJLWUNDNlJ3YmNEMUdZOG9sbnh1RnlvbW5JaVJVdzF3T0RLVHhmX0M4OGNj?oc=5",
-        "source": "Le Temps",
-        "published": "Thu, 30 Apr 2026 07:00:00 GMT"
-      },
       {
         "title": "Vidéo Suisse | Le Nouvelliste - L'actualité valaisanne, suisse et internationale",
         "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4WDNCNUtXVEJwcUJJMHQ2SzExYVBoVUEwcmR0ODRXdU85amtabmFPazFsNmxlekdsa1RQbXYxblhMeGx2OWpyRlUxZGJ4QW5LbXoxcjFNN21iU2lUcFk1dFV3aVQ0VWc?oc=5",
         "source": "Le Nouvelliste",
         "published": "Tue, 17 Nov 2026 09:30:35 GMT"
-      },
-      {
-        "title": "La Genève internationale a besoin d’une Suisse neutre",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUzNYTE9la25jMzA5Zk1JbXA0eDRsSjBxcXlDZkRIR2FLTWZjNUUtTTJJUWZ1aERNWUtfaW1MZFdNSXBkcm9ma3czUk1OVmt5Y3lOX1dOdmdlYnREZDNmeURzdjgtMXJ0MHA4Z2lkRW5XUDJXMUwzVWxwbGQyX0tmdGxKZTBtTHdvc1VrNlFWVVptbjJiSXk2QVYzc1dvSUVDTlpZb01CQ1FKUGc?oc=5",
-        "source": "UDC Suisse",
-        "published": "Wed, 23 Sep 2026 07:00:00 GMT"
       },
       {
         "title": "La Suisse en passe de devenir le prochain pays hôte des Jeux olympiques d'hiver 2038?",
@@ -27,28 +15,40 @@
         "published": "Thu, 03 Dec 2026 16:28:00 GMT"
       },
       {
+        "title": "La Genève internationale a besoin d’une Suisse neutre",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUzNYTE9la25jMzA5Zk1JbXA0eDRsSjBxcXlDZkRIR2FLTWZjNUUtTTJJUWZ1aERNWUtfaW1MZFdNSXBkcm9ma3czUk1OVmt5Y3lOX1dOdmdlYnREZDNmeURzdjgtMXJ0MHA4Z2lkRW5XUDJXMUwzVWxwbGQyX0tmdGxKZTBtTHdvc1VrNlFWVVptbjJiSXk2QVYzc1dvSUVDTlpZb01CQ1FKUGc?oc=5",
+        "source": "UDC Suisse",
+        "published": "Wed, 23 Sep 2026 07:00:00 GMT"
+      },
+      {
+        "title": "La fusillade d’Aarau, un drame local à la résonance internationale",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR0VHOUxhcGh6Z0MySnc1dk53WWZ0eF9STmFPd1lDVThqVWhZNVZHLUNDRmNRRWJhcl9acDMweHVfNlNqNnNBT0NXZkhvX0ExYnlNV1JsYXBETXBILVBDZVk4bTNlOXlGU3pyRUNlMzVnWXBKME5BZ3FvVmZadmxWWlpOQUttMkhKLUszVmp2UnhoUktIalBKQ3VyWnljQmZi?oc=5",
+        "source": "Le Temps",
+        "published": "Wed, 02 Sep 2026 07:00:00 GMT"
+      },
+      {
+        "title": "Israël, Starlink, Ebola et Suisse : les informations de la nuit",
+        "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPcEpaVFBtcFNubzRRSUNTYlhhWTVKQXBWY1dPeFVTWjlNWDNnblBwX3JXdGlHNDhSWTdfYXdacndxSFp0MWxhTTBjLW1WQVhzenV1cnJzY2lfaTFvaEJVWm5UTFh6ckJpUEQyWDcxVzI1ejlYQ3BwbVVMcUhZVHhWTkFRN3FLT1ZYRG92dVBHX3RmX19zek5ySHM3ZTM1VDh4RFNENGZlV3V5aEdHdE4wR3FqWGQ2N3V4SHc3ZFpjUl9NcjZhRGFMUmpzZW13clo1eGxr?oc=5",
+        "source": "Courrier international",
+        "published": "Mon, 30 Nov 2026 04:57:32 GMT"
+      },
+      {
         "title": "Ces 8 grandes banques internationales voudraient fusionner avec UBS",
         "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOckx0TXc1d2VMei1sWmk4OERIT0U1SjVLV2NBOXJpdkQweGVLNVlnTEpRTVJBY0RscDlxbDdwZmVpVU1qRkJPcE4teHBVN1NzamVlaEFLU3NqcmlfMkZuSTVIeXU4MUJILUQ4Nm42eVlpeXprTlI3UFRsenljMkRwODRuakV2eGJLYUN6ZVlvaDBNWnpUdXRrb0tXbDY4OXlFSXI5Z2FrTFBhd1FOeUxpWHlQeXNtSV9CTFE?oc=5",
         "source": "Watson",
         "published": "Sun, 27 Sep 2026 07:00:00 GMT"
       },
       {
-        "title": "Situation en Israël et dans le Territoire palestinien occupé",
-        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SWlpUWndVRFIyR3RQdWNiVU9iOVNodkgtRGd4alg3MTFld2xTS2dHYjdMS0xsS1hZMUoyWmdxMUpKSTNfQzVRS2dENV9GSmFpV2I5SDBOZ3NBdDhZYVlSMV9KeEg?oc=5",
-        "source": "eda.admin",
-        "published": "Tue, 17 Feb 2026 14:29:46 GMT"
-      },
-      {
-        "title": "L'inaction d'Ignazio Cassis concernant Gaza dénoncée par 25 avocats auprès de la Cour pénale internationale",
-        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQ00tQS1IRzczZHg4ZEdNTy1Hd0xTX0pHWC1WdUx6elBmaVJtM2tLQWgwQ0ExeWFDN1E5X3FXT0pKaDhEeHo5ekdNRlRyRjNqTXdPenVQWjFXU19vUktIUGlfYXBSU1RLbkFydDdwRkREUXk5RFI2WFJ0YUFDS05scVRNUUxYQmMxUkFjRG5ESnZ4aTZpTTVDZ3ppNGJfZlBvOG1SY0RjWDF6RHB1N2FyQ1pNSk1ieDRPVTB1Rm50TVp0azNUYktJc05yRHItWFJr?oc=5",
-        "source": "rts.ch",
-        "published": "Tue, 03 Feb 2026 08:00:00 GMT"
-      },
-      {
         "title": "Pour la presse internationale, le rejet de l’initiative sur la neutralité révèle une Suisse moins isolationniste",
         "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOUUlhcnhxZmI3Qkx5YXgyV2JpdjhCQ2xYallUR25YNHZDNTVaY05NbHhlY0JZODc2WHVyTVZLSUcyVjYzY2xicGVZeDgweFNLMVhzZTVhTkNyc2N4SzZMbkJrdFJ1NEpzZUFZOFhDUUpsakJ0eHV4aXNfYVpHTkdzdDJUZHBySnhFRHpNNzRlZ0dwZTF1R1NIUm5lRUN6VnpheWVJWkZ4VUx3R2t2ZFhnNjhqZzUyNXhQTmtzZnBaaUNYWGU2NUl3R3dNZjZ0aFJvVnR3bTZQTkVkZlp6eXNSX09kLTFfRDFfRzlLNUtTZkZ3aVh4YjlVUEdTWmV3YkhxNzktVU9ub0R0YUtnWWhlaUV4TThTZw?oc=5",
         "source": "SWI swissinfo.ch",
         "published": "Mon, 28 Sep 2026 07:00:00 GMT"
+      },
+      {
+        "title": "VIDÉO. Suisse: la neutralité remise en question",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUlpMN0dqVldaOGc1ZW1icTdfSzl4eGI4emxPeTgwSEtsMFRuZWdpcFVHa0hlNGd1ek0wQ0lWMkVYQmR3OVBTaUhRZk5MaXJHUUY2c1dvSjFiSG9sOXNjQlhtUEZwb1RUSWd2TloxY3JPbkR3RlVUWlZ4bTFfY1h2Y00zbmJObFM4NTZGSk1QbkFCeGhJZW1FSVdodnludGdCLXc?oc=5",
+        "source": "tv5monde",
+        "published": "Sun, 29 Nov 2026 08:00:00 GMT"
       }
     ],
     "Horlogerie": [
@@ -127,28 +127,28 @@
         "published": "Tue, 14 Apr 2026 07:00:00 GMT"
       },
       {
-        "title": "Vortex, la mini-navette de Dassault Aviation pour la nouvelle ère spatiale qui s'ouvre",
-        "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNX2c5SF83M1k0bjcwU2FWZ1NoYVNqM0d5N3RzTVhwekpHRkJGejg5MEZIdmRCbnFkbGRkR05nTV9vZjJFc2ttRTNWWmdKaVcxVWt0NW8waThmZ1pocGt0WUllY2xEUUg2RmRRWUNWcHoxOXJRQWZPbmU5TEF0MXFETHZQYjhsd1hOekkyWU1KZnBCaDhtQ0FIYkJNXzc1U1F5bVRJOW5zMWx4S2Z0RmJYQnN6WmJEQmtSQ0g2d1dMd1BHU2NyTW9JSjJHenVIejQwWEItZFdEZ1NQaGRyaC1kTw?oc=5",
-        "source": "Futura, le média qui explore le monde",
-        "published": "Wed, 29 Apr 2026 07:00:00 GMT"
-      },
-      {
         "title": "Un rover à quatre roues et deux bras: la Chine mise sur un robot inédit pour la Lune",
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTy0yWHZwVHJtdjdHTjk3T2JHSEZJOEV3TGl1bVFwMjFHOVVnMTFuMnpYaE1zMHBCSTc0c1prbTJ2TTFVNlNPRUFLN0tPSlR6TnRsb0hPdk44U1RxT1lMalhQby1WXzg0d3l2TG43bGM0M0FlWjBMWVYzOTZJU0twSktoVW9FMHlRQmVTNGVmMkEwTWlwQ2xmVVBhb24yY0ZWMDBEQjc0NldtM0NVUUlv?oc=5",
         "source": "magazine GEO",
         "published": "Tue, 12 May 2026 07:00:00 GMT"
       },
       {
-        "title": "Succès historique : l'ESA et la NASA testent la liaison",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOU8xejV5aTdfTjZYV3RNekJLTndzcWdtMVVLa3VaWVFhdlU1Z0hyZWpRbENGMFJ1UHUzVDNpSF9nUDA0ZkVUTjVpN0N1OW1PaTBzLWVTN2s2LTNfSk5zNk5jMzdjYXB4OE0tbmlJUHNOMnZxaXNYdm9PQ2JyQ3pHMGdLNGZ5eVpVOFFFWThIdXJsRlV4dEZ4eExxWGgzblpJNm1QSzhrMFJXT0J0UGZKQXRiQ1lvODltbmc?oc=5",
-        "source": "KarloBag.eu",
-        "published": "Thu, 28 Aug 2025 07:00:00 GMT"
-      },
-      {
         "title": "Vaisseaux-mères et chasseurs spatiaux : la Chine officialise son incroyable projet Nantianmen !",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ282QmNiQ0J2c0p5NnJSbXc2TW1qQmtoRDdvWHVaNi1aUkNya01QZ2RjZFdaaWRlY2ZUaDVJUnI2Z0tyb1BmTUd6VnBEcENyY25VOWM3c1c3ZVUtSjFXVVB5dHFKOVVCZk5ncEoyUUFiaGVUeWE1RXJ6NTBaSlBTVnZvMTVxaUdTVW1GbVlYV1ZLSjdpZmZYamxMdFJ0WVh2ek9J0gGoAUFVX3lxTE51UlF4Ui1mVFIyNFAzNHVUaGNkNEJMT3BkVWRaRmpHQ0U3N1JwczVhcktFdnBrR3drZHdjN2ZUVlFVal9BVjZkM2V4WGZFVEN3X2dqaHd4QUdteUdBM0VfZlBrN241Vk5oX3JvbXNwbS1qU0k0SUZKdk5iMTBBZGpObHdMRmh1V250aEIwdDRIYVZPNlgtQzYwZ1llUVpfakVGQXA1S3Nycw?oc=5",
         "source": "Génération NT",
         "published": "Sat, 17 Jan 2026 08:00:00 GMT"
+      },
+      {
+        "title": "2,6 Gbit/s en plein vol : l’incroyable prouesse européenne au-dessus de Nîmes",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOFA4d2NmNHd2SUl5OTZZOHpjOHRoQ3ZTa0loaTZRVDJUbFhZVzktVDJOV2FWSkIzRnN0UEp5SkJnSjlWMnpWUy1HVkVMMW9vb2FJaThmVmFlZHRyUnliSVNETExHQzk0RmFycXowS1k1Nl90UU5meXpXM21LOGQxeFgybGw2MzdQN1VidE1zdlNWQ3VSUlVGQUh6WkRfa2szSElsMjZGeUM2T2ZFUWh3QzdKN0xLNVk?oc=5",
+        "source": "Numerama",
+        "published": "Thu, 26 Feb 2026 08:00:00 GMT"
+      },
+      {
+        "title": "Succès historique : l'ESA et la NASA testent la liaison",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOU8xejV5aTdfTjZYV3RNekJLTndzcWdtMVVLa3VaWVFhdlU1Z0hyZWpRbENGMFJ1UHUzVDNpSF9nUDA0ZkVUTjVpN0N1OW1PaTBzLWVTN2s2LTNfSk5zNk5jMzdjYXB4OE0tbmlJUHNOMnZxaXNYdm9PQ2JyQ3pHMGdLNGZ5eVpVOFFFWThIdXJsRlV4dEZ4eExxWGgzblpJNm1QSzhrMFJXT0J0UGZKQXRiQ1lvODltbmc?oc=5",
+        "source": "KarloBag.eu",
+        "published": "Thu, 28 Aug 2025 07:00:00 GMT"
       }
     ],
     "Économie": [
@@ -189,16 +189,16 @@
         "published": "Fri, 11 Sep 2026 07:00:00 GMT"
       },
       {
-        "title": "«La Suisse porte une responsabilité particulière lorsqu’elle exporte des armes»",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSWo3SEtkUzg5X0gzZDJnUlQ5eGRyVnpmTTg4bE9kVndLd2dnVnRwYW9WVThTWWtMcUNWT1JjaHMwWmRuLWwzOXd6RFpEbXFpQ3RPTXRpaTdxVnlqMFdTbGhWOC1kTGJfRktuTC01aUxMc0J2emFPYjZGZXlvdkVPc0ozUDYxRUZ6UEh0YUhfSm5BdUtEZWdCVHo3aC1nWG5RbXhnaVFoN2RhQmc1ck1oWDE5aENpMWpKWFAxZHI5ZTR4WG1BNjd4VzZjQ2R5RUU?oc=5",
-        "source": "SWI swissinfo.ch",
-        "published": "Thu, 22 Oct 2026 07:00:00 GMT"
-      },
-      {
         "title": "«Nous ne pouvons plus rester les bras croisés»: le franc suisse a un problème",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUXVROVY4dklybDdaZUpyN3lrNzJsclhfS0pYWTlvNmtRbEVNSEQ4UWpuaUpBajRTSWVVRk1HaTl1S0RMQjRFcXlna05zSWpyaFpFcDRoLWJKcHotM2tweVdidGM0WThoRG8ydGJXUVl5Y0xyWU05QmhBajBPWnhJYjB2REJ5NldCdnZQV0ZETThKOERubUFXNlY2UW1IMW9vRDdUcWp2UkpsaWxySnJDeXNsSk8?oc=5",
         "source": "Watson",
         "published": "Sat, 04 Jul 2026 07:00:00 GMT"
+      },
+      {
+        "title": "« On met un pied de plus à l’international » : leader de la location d’engins de levage, l’entreprise lot-et-garonnaise Acces Industrie investit en Suisse",
+        "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQYWpqdnpGanJ2N3g2ak5YSVNIQURocFY4ZzlzMjJkVHpEcXBNN0FteUItUVRGXzktNG1DVlYxb2RGX1Z4dVFJbUhkZUJWaGlhTlNYako5S05yTFVxeFk4Wk9WWEJUQllIUHREZWN0Q3pmaE9KNzRYMU1DYk9GeEZwYnhmVGkxdDc1aTFhMF9qbGE2SmxoZTZrV2FBWFowclU4TDVrRlRHYzEwcWRuOFVRTFo0dGhKTEc1NnlrZUFtMTEyeldBXzVDOFhXRWw3dE5CeGxRVjdsV05UbHN3RFZuOVRWR2FKQmhpRjdrNDV6NnJuOVVMZ2VHbk01Wl96TVFVVXVHcVlGOVRTLWFhSWJ5SlpObTlwVVFjSC05WWhtbkdyay0xbmgtMWlxQmh5UQ?oc=5",
+        "source": "Sud Ouest",
+        "published": "Thu, 08 Oct 2026 07:00:00 GMT"
       }
     ]
   },
