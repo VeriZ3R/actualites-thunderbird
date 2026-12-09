@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T04:45:29+00:00",
+  "updated": "2026-12-09T20:52:31+00:00",
   "categories": {
     "Suisse & Monde": [
       {
@@ -165,6 +165,12 @@
         "published": "Thu, 03 Sep 2026 07:00:00 GMT"
       },
       {
+        "title": "Résiliente, mais pas à l’abri: l’industrie suisse face à une double pression",
+        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRXJWWnR0SE03R2RicTNSS19mV1YtMmx1UzdSekdzck83ZlJrcG5vRHd5YklhRWVjYkhYYTdtNlZVa0xEQnA0NkNaRXdIcnFLdWtyODFkeDYyWHBSajdUall6ZXpjT2EyalJGVWV3c1U1eGFheEU0NW1RX2E2c2EzOWY4RDY4VlJKZjJPek1Sa0JsNU9haG5WQ0VjRlVFZllXUHdlcHVQTkJvQmZqaVNyZHlYYmdJUUpJM2d0dUt6d3c1RXI1WXVwWDE5bXViR2FjYl9xOUQ2OUdMTEFUTkNTZ0k4dVE?oc=5",
+        "source": "allnews.ch",
+        "published": "Mon, 21 Sep 2026 07:00:00 GMT"
+      },
+      {
         "title": "Ce plan socialiste pour soutenir l'économie suisse est rejeté",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMEd2RVdVbUpmZTBXVjNEc2Z5dDN3X3h4N2d2OTJXdGZpQVVDQzFfSnZZazFVZE9DMXhrdGRnZVJKNnAzdzh5cm9vb3EyUVF4Yk4tRDlVZ04zZzdzbTdCRndNNlpOYmhxME91V3F4Qm5lYkpNTHNFOGFLdU1OZHhwNkRoQjVCbmZJOTh0MlJmc1Z3WURBWjV0RzF2VnYtVFhOdGNGZEdtNzlsMVMtOFZfWEJsWE4?oc=5",
         "source": "Watson",
@@ -177,28 +183,22 @@
         "published": "Tue, 20 Oct 2026 07:00:00 GMT"
       },
       {
-        "title": "Entre incertitudes et tensions, l’économie suisse ralentit dans un contexte international dégradé",
-        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSkxaSmZRMjkycW9QdUlRblNBdmd2TmJWdG9GTlp5b3hmVWdCM0luUTlTa2JOOUYyOFo0QjRBbUlmZExQMjRqeWJld01xYU4zM0FEakFNQzlzV09NWmF2MDlXdXFoZHI5cExKT1RlbHJnSTlQU0N4OVNCOTVXd2VTMlJBd2wxX3NWaUVTZmQ3VFlWMURYM19iTXJTaUR5Y3RtWXVmNFQyYktYVzNiVkI5cWFZNUZKaFE0dHRIR1FsMjMwVDhEcV9r?oc=5",
-        "source": "Le Temps",
-        "published": "Fri, 19 Jun 2026 07:00:00 GMT"
-      },
-      {
         "title": "Suisse - Veille économique et financière du 5 au 10 septembre",
         "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPSzZ3d0lVOC1na0NmN0xzdHNTR1NfRjI0Y2FockE2elpVQnQ5dVlIbV9vQ1NEOHY3VDlFa1htTC1vTmxCNkp6MkRSRk9Dbk1HT29XWFdBSlVtT2tObl9XaVZNQVRTeXpUSUN5RV96NzZTa19wVWVGXzFBaktlY3NzYUdKb3hWdnNPOHVFSWUtNEx2UFVBOEppU3F2a2IwSlhKdnBIemVxN0hZRmJKV3EtaWlPOXE1UQ?oc=5",
         "source": "economie.gouv.fr",
         "published": "Fri, 11 Sep 2026 07:00:00 GMT"
       },
       {
+        "title": "Entre incertitudes et tensions, l’économie suisse ralentit dans un contexte international dégradé",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSkxaSmZRMjkycW9QdUlRblNBdmd2TmJWdG9GTlp5b3hmVWdCM0luUTlTa2JOOUYyOFo0QjRBbUlmZExQMjRqeWJld01xYU4zM0FEakFNQzlzV09NWmF2MDlXdXFoZHI5cExKT1RlbHJnSTlQU0N4OVNCOTVXd2VTMlJBd2wxX3NWaUVTZmQ3VFlWMURYM19iTXJTaUR5Y3RtWXVmNFQyYktYVzNiVkI5cWFZNUZKaFE0dHRIR1FsMjMwVDhEcV9r?oc=5",
+        "source": "Le Temps",
+        "published": "Fri, 19 Jun 2026 07:00:00 GMT"
+      },
+      {
         "title": "«Nous ne pouvons plus rester les bras croisés»: le franc suisse a un problème",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUXVROVY4dklybDdaZUpyN3lrNzJsclhfS0pYWTlvNmtRbEVNSEQ4UWpuaUpBajRTSWVVRk1HaTl1S0RMQjRFcXlna05zSWpyaFpFcDRoLWJKcHotM2tweVdidGM0WThoRG8ydGJXUVl5Y0xyWU05QmhBajBPWnhJYjB2REJ5NldCdnZQV0ZETThKOERubUFXNlY2UW1IMW9vRDdUcWp2UkpsaWxySnJDeXNsSk8?oc=5",
         "source": "Watson",
         "published": "Sat, 04 Jul 2026 07:00:00 GMT"
-      },
-      {
-        "title": "« On met un pied de plus à l’international » : leader de la location d’engins de levage, l’entreprise lot-et-garonnaise Acces Industrie investit en Suisse",
-        "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQYWpqdnpGanJ2N3g2ak5YSVNIQURocFY4ZzlzMjJkVHpEcXBNN0FteUItUVRGXzktNG1DVlYxb2RGX1Z4dVFJbUhkZUJWaGlhTlNYako5S05yTFVxeFk4Wk9WWEJUQllIUHREZWN0Q3pmaE9KNzRYMU1DYk9GeEZwYnhmVGkxdDc1aTFhMF9qbGE2SmxoZTZrV2FBWFowclU4TDVrRlRHYzEwcWRuOFVRTFo0dGhKTEc1NnlrZUFtMTEyeldBXzVDOFhXRWw3dE5CeGxRVjdsV05UbHN3RFZuOVRWR2FKQmhpRjdrNDV6NnJuOVVMZ2VHbk01Wl96TVFVVXVHcVlGOVRTLWFhSWJ5SlpObTlwVVFjSC05WWhtbkdyay0xbmgtMWlxQmh5UQ?oc=5",
-        "source": "Sud Ouest",
-        "published": "Thu, 08 Oct 2026 07:00:00 GMT"
       }
     ]
   },
