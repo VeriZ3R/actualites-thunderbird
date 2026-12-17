@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T12:58:14+00:00",
+  "updated": "2026-12-17T18:59:29+00:00",
   "categories": {
     "Suisse & Monde": [
       {
@@ -33,12 +33,6 @@
         "published": "Mon, 30 Nov 2026 08:00:00 GMT"
       },
       {
-        "title": "Ces 8 grandes banques internationales voudraient fusionner avec UBS",
-        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOckx0TXc1d2VMei1sWmk4OERIT0U1SjVLV2NBOXJpdkQweGVLNVlnTEpRTVJBY0RscDlxbDdwZmVpVU1qRkJPcE4teHBVN1NzamVlaEFLU3NqcmlfMkZuSTVIeXU4MUJILUQ4Nm42eVlpeXprTlI3UFRsenljMkRwODRuakV2eGJLYUN6ZVlvaDBNWnpUdXRrb0tXbDY4OXlFSXI5Z2FrTFBhd1FOeUxpWHlQeXNtSV9CTFE?oc=5",
-        "source": "Watson",
-        "published": "Sun, 27 Sep 2026 07:00:00 GMT"
-      },
-      {
         "title": "VIDÉO. Suisse: la neutralité remise en question",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUlpMN0dqVldaOGc1ZW1icTdfSzl4eGI4emxPeTgwSEtsMFRuZWdpcFVHa0hlNGd1ek0wQ0lWMkVYQmR3OVBTaUhRZk5MaXJHUUY2c1dvSjFiSG9sOXNjQlhtUEZwb1RUSWd2TloxY3JPbkR3RlVUWlZ4bTFfY1h2Y00zbmJObFM4NTZGSk1QbkFCeGhJZW1FSVdodnludGdCLXc?oc=5",
         "source": "tv5monde",
@@ -49,6 +43,12 @@
         "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5oYmxnblM5clBVaVZwRXNaWkgzNW9YeEw5aV8wSHp0UzZvTlBnZ0hPbEpEWFMzRFdJNnFoa0NyMVN5cXNJZmMwWUpBQUNTZ19WZ0tOeGNZRVRMS0hINWNUWUxvb29JbGd3T1ZSRV9OcjF5RTlmWS05ZQ?oc=5",
         "source": "Le Nouvelliste",
         "published": "Fri, 10 Jul 2026 03:55:40 GMT"
+      },
+      {
+        "title": "Pour la presse internationale, le rejet de l’initiative sur la neutralité révèle une Suisse moins isolationniste",
+        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOUUlhcnhxZmI3Qkx5YXgyV2JpdjhCQ2xYallUR25YNHZDNTVaY05NbHhlY0JZODc2WHVyTVZLSUcyVjYzY2xicGVZeDgweFNLMVhzZTVhTkNyc2N4SzZMbkJrdFJ1NEpzZUFZOFhDUUpsakJ0eHV4aXNfYVpHTkdzdDJUZHBySnhFRHpNNzRlZ0dwZTF1R1NIUm5lRUN6VnpheWVJWkZ4VUx3R2t2ZFhnNjhqZzUyNXhQTmtzZnBaaUNYWGU2NUl3R3dNZjZ0aFJvVnR3bTZQTkVkZlp6eXNSX09kLTFfRDFfRzlLNUtTZkZ3aVh4YjlVUEdTWmV3YkhxNzktVU9ub0R0YUtnWWhlaUV4TThTZw?oc=5",
+        "source": "SWI swissinfo.ch",
+        "published": "Mon, 28 Sep 2026 07:00:00 GMT"
       }
     ],
     "Horlogerie": [
@@ -139,16 +139,16 @@
         "published": "Sat, 12 Sep 2026 07:00:00 GMT"
       },
       {
-        "title": "Pour ravitailler ses satellites, la Chine teste ce bras robotique flexible",
-        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaS1QRVhGMHJka0EwWGNON2RBd19HRzZyMDUtajkwOU1reUZKYmtCRXdFaC0wT29ETEdMaUFWZGRSM0FaYVozcnVTRkZOOHJyQlFvakF0NXFCU1AwNkZDazlqMzZHT25odmtoRHdJeXV2bjJiS2pva0J1UTBUTVo5VlNwRVpNRXhhQnRZd0RtZFVtTVktVHBXNnU2dUNvSHR4Ym5SRG8tZ3N2UHR3NFl1azA4cGxhQ1BCZ0w1dmxIMERWaVYyYkRaeTlyOA?oc=5",
-        "source": "Science et vie",
-        "published": "Wed, 08 Apr 2026 07:00:00 GMT"
-      },
-      {
         "title": "Vaisseaux-mères et chasseurs spatiaux : la Chine officialise son incroyable projet Nantianmen !",
         "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQQ282QmNiQ0J2c0p5NnJSbXc2TW1qQmtoRDdvWHVaNi1aUkNya01QZ2RjZFdaaWRlY2ZUaDVJUnI2Z0tyb1BmTUd6VnBEcENyY25VOWM3c1c3ZVUtSjFXVVB5dHFKOVVCZk5ncEoyUUFiaGVUeWE1RXJ6NTBaSlBTVnZvMTVxaUdTVW1GbVlYV1ZLSjdpZmZYamxMdFJ0WVh2ek9J0gGoAUFVX3lxTE51UlF4Ui1mVFIyNFAzNHVUaGNkNEJMT3BkVWRaRmpHQ0U3N1JwczVhcktFdnBrR3drZHdjN2ZUVlFVal9BVjZkM2V4WGZFVEN3X2dqaHd4QUdteUdBM0VfZlBrN241Vk5oX3JvbXNwbS1qU0k0SUZKdk5iMTBBZGpObHdMRmh1V250aEIwdDRIYVZPNlgtQzYwZ1llUVpfakVGQXA1S3Nycw?oc=5",
         "source": "Génération NT",
         "published": "Sat, 17 Jan 2026 08:00:00 GMT"
+      },
+      {
+        "title": "La Nasa va tester la fibre laser dans l'espace !",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTmhwYXhjVWItcmFlOHhDY0FZZ0lfbXdha1NramJwbERXbmpHZUNvM2J2dWxQTE5fb2F1YXNVSlVzMEJvN2RKalJXOW9fRUp4VmRJcmszdVJFR2lSVU14THhEQXUwNVZzWlAwalI2WkFGQUxwS3pET2RkNEdkVklFNWlQZU4yc1JvVmVrUUswR0I0RVV4YlVLQWhLU3c5MzBzdzBGMzMtb2h6N0JRSi1FRmFzWGdHdmc?oc=5",
+        "source": "Futura, le média qui explore le monde",
+        "published": "Tue, 25 Jan 2022 08:00:00 GMT"
       }
     ],
     "Économie": [
