@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T23:41:08+00:00",
+  "updated": "2026-12-19T05:06:26+00:00",
   "categories": {
     "Suisse & Monde": [
       {
@@ -45,10 +45,10 @@
         "published": "Mon, 30 Nov 2026 08:00:00 GMT"
       },
       {
-        "title": "Pour la presse internationale, le rejet de l’initiative sur la neutralité révèle une Suisse moins isolationniste",
-        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOUUlhcnhxZmI3Qkx5YXgyV2JpdjhCQ2xYallUR25YNHZDNTVaY05NbHhlY0JZODc2WHVyTVZLSUcyVjYzY2xicGVZeDgweFNLMVhzZTVhTkNyc2N4SzZMbkJrdFJ1NEpzZUFZOFhDUUpsakJ0eHV4aXNfYVpHTkdzdDJUZHBySnhFRHpNNzRlZ0dwZTF1R1NIUm5lRUN6VnpheWVJWkZ4VUx3R2t2ZFhnNjhqZzUyNXhQTmtzZnBaaUNYWGU2NUl3R3dNZjZ0aFJvVnR3bTZQTkVkZlp6eXNSX09kLTFfRDFfRzlLNUtTZkZ3aVh4YjlVUEdTWmV3YkhxNzktVU9ub0R0YUtnWWhlaUV4TThTZw?oc=5",
-        "source": "SWI swissinfo.ch",
-        "published": "Mon, 28 Sep 2026 07:00:00 GMT"
+        "title": "VIDÉO. Suisse: la neutralité remise en question",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUlpMN0dqVldaOGc1ZW1icTdfSzl4eGI4emxPeTgwSEtsMFRuZWdpcFVHa0hlNGd1ek0wQ0lWMkVYQmR3OVBTaUhRZk5MaXJHUUY2c1dvSjFiSG9sOXNjQlhtUEZwb1RUSWd2TloxY3JPbkR3RlVUWlZ4bTFfY1h2Y00zbmJObFM4NTZGSk1QbkFCeGhJZW1FSVdodnludGdCLXc?oc=5",
+        "source": "tv5monde",
+        "published": "Sun, 29 Nov 2026 08:00:00 GMT"
       }
     ],
     "Horlogerie": [
@@ -95,13 +95,19 @@
         "published": "Thu, 15 Jan 2026 08:00:00 GMT"
       },
       {
-        "title": "L’horlogerie en 1927: des changements structurels majeurs",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdmYtbjJYdFJGRi1JTVFlN2V5T0JSZnFacTIyVWZPOUZYVXZpdkxueC1UMjdnSFp1SXVUYjB0RS15MVMtUEtQRTZ6QWp3VHd1cWlCak9VNDhWVkRNRGRMUG5VcUtMcUw0SFdnM3d2dVF6Zjl1cnQyNWRBdG1kRDNvcXNQZmliYmRNS0JBWkd4bDEzdVk0LUNSdTY1U0JXdHlmcktQdDlKUU5Fb0xLWldPbDZPaEgtdw?oc=5",
-        "source": "Europastar.ch",
-        "published": "Sun, 08 May 2022 07:00:00 GMT"
+        "title": "Zenith dévoile la montre « la plus précise » du monde",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRjFXWEpyaThsaHNjSVZZZUswS09XdThZNkc0dlg3SVJxVFcySjZaeUhFczFwSVlUU0gya0c2alpmb0pmYkFHNnMzaVRkQnl6R1dJMTB4RnNqRmNhVDZnR0Z2eTJ1ZFdVazZkd1ZTamhweUJsaEpIM1hMZGd1c0VGdi1DZzRSdlFSNnpPUktoaTQ0bnd6bVJFRFpsbHk4UldxbkEtY1VB?oc=5",
+        "source": "RFJ",
+        "published": "Thu, 14 Sep 2017 07:00:00 GMT"
       }
     ],
     "Sciences & Technologies": [
+      {
+        "title": "La NASA teste la communication quantique aérienne : des photons transmis entre un avion et une station au sol",
+        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZDltSk9ZMlc0ampQa2x1ZlJpbmNrY0hyeFVmc2MyN0d1UkJXUl9UV3AzY1h4Q0pZSER3eUNvRWVqRFVaNG02YTNGVlRXa0dEZDRlX09US2lULVVndTliVEFFWEJBRnYxTm1laWFzR3dHZUtQbkd1RlJBWVIxVExSQ0I5OE5IUVVXUGV2NVpUb1ByeDV2RVlkSkNRNWcxZlBNdGpZVlpyNXBHQW5Ddk5PNFZSUDR3REsyMWRReHBR?oc=5",
+        "source": "KarloBag.eu",
+        "published": "Sat, 19 Dec 2026 02:10:03 GMT"
+      },
       {
         "title": "NASA teste la communication quantique entre un avion et le sol pour de futurs réseaux sécurisés",
         "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRmVaRl9zakxaWC0ybUM4XzdjbjV1dGhaSzlUakxwSUZpeE5nOUNoeDRFc3pHaVZUUFJHRTktVHlxY3RkTTBLcU9hZ2FsM3JzZkRvbERKRGliWTgzQWQtV0Q0VS1VUHljMzdpTU5Vd2Z3aTl5U0xZdmRQNEY1YVpfZ3hhNG5MTXRkT09xTmNJM2loSG1GczhreS0yeVk4YXdYQnN2SnZFQVN4NDJXeTZSU0FiYlFmY0ZOLXEtT2EyUQ?oc=5",
@@ -143,21 +149,9 @@
         "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNTy0yWHZwVHJtdjdHTjk3T2JHSEZJOEV3TGl1bVFwMjFHOVVnMTFuMnpYaE1zMHBCSTc0c1prbTJ2TTFVNlNPRUFLN0tPSlR6TnRsb0hPdk44U1RxT1lMalhQby1WXzg0d3l2TG43bGM0M0FlWjBMWVYzOTZJU0twSktoVW9FMHlRQmVTNGVmMkEwTWlwQ2xmVVBhb24yY0ZWMDBEQjc0NldtM0NVUUlv?oc=5",
         "source": "magazine GEO",
         "published": "Tue, 12 May 2026 07:00:00 GMT"
-      },
-      {
-        "title": "Pour dépasser le Rafale, l'Allemagne s'allie à l'Espagne et la Suède : le trio menace maintenant l'indépendance militaire française",
-        "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQMklIMmwxcGg1MXVIUmNyendXQ2NLVHdCYXVWeXE5cmg1TTVMMllvY2RRZTk1OHJMZVZnaFNGdXBQUkxzb0xQRmluZHI1eXEyY3RSVnVqVHZxaVBxLUE5R2NtYzQwVHRzWWltZVM4TkFWVlRYZmVKN1RReFFZaUtVYkpCdmxBWVZKSHlnMzljLUlhMmZjR2p3RE1Sa2s4LVpoR2hOQTJlcml3cFljckdNSVJmV21kVk9vZmFJVU4zWGFRNHJDc3NacEdJMURSQjR6TlFXX25wR3JNYlcyUGR0aUFiQTU5SDFyaF9vQ0R4QjVrU1lJQzRFdEVobkVXek5NeFRJT3EzcXJYUjFPMlhQMEFqN0Z1Zw?oc=5",
-        "source": "Science et vie",
-        "published": "Thu, 18 Jun 2026 07:00:00 GMT"
       }
     ],
     "Économie": [
-      {
-        "title": "Meilleur cadre pour les sciences de la vie et la pharma",
-        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb3RxbVUydHM5RFNmLXNhYUJteVZ6SHNLSXJkSlRzeEhSMG9raEZ3aTVWZGdGZk14bXFLeE4tWEhTcDIxa0hmRi11cGw2THpNYldSenFqU2hkMkJQU2xPekdzNjdNRUxkWDd4TThfZTg2ODB0UHpOV2NMVF9jWl9pNGxPajcwUng4LTBmdDV0aThEd3c1blJJTw?oc=5",
-        "source": "Rhône FM",
-        "published": "Fri, 11 Dec 2026 12:30:00 GMT"
-      },
       {
         "title": "Ce que pèse vraiment l’industrie suisse de l’armement",
         "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPdWp2UFl2ODUtbmE1TjZRbDZIN29qRk1QS0llU0tWVGNzWGM4OFp0RnhxUlhfeUpiVXI0UDhQSElfZjdnQkk0MXMtUXQzZ19nNWVkWXlpdGwxVkdlVnpHQTl1RjdpMUJTR1pkLW1jUWUxbFJvTVh5LXlsODVnUnpTWVYwUXNkY0U3RElSTW1wclM0cTNXbWpwelU0eWNYcElCUmdObWh4OA?oc=5",
@@ -165,10 +159,22 @@
         "published": "Thu, 29 Oct 2026 07:00:00 GMT"
       },
       {
-        "title": "Emmenée par l’industrie pharmaceutique, l’économie suisse a pressé sur l’accélérateur ce printemps",
-        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeF8td3pEY3AtVkl2bU5hTmhSeEg3UWNpV2dpY3QwSFBOLXdaUnFJMThpd3Rpang4QndnM1FKZXo4aWthV2czR1ItaDUxQ25lN1lud1BJeWdMY2xFRGhtU3F1QnlidXFsdGk2SWdfejNVTE9pQlItcmlUaWRqb1BtVElMaW1WcnpUNnBaQllvX2ZJTk5YQi1LeWg0UmQtNmI3SHlMMnRvY04xYUtza2d6c3hNRGYtZWI0cFBWWUVNdEpmY2hmZUtzZw?oc=5",
+        "title": "Entre incertitudes et tensions, l’économie suisse ralentit dans un contexte international dégradé",
+        "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOSkxaSmZRMjkycW9QdUlRblNBdmd2TmJWdG9GTlp5b3hmVWdCM0luUTlTa2JOOUYyOFo0QjRBbUlmZExQMjRqeWJld01xYU4zM0FEakFNQzlzV09NWmF2MDlXdXFoZHI5cExKT1RlbHJnSTlQU0N4OVNCOTVXd2VTMlJBd2wxX3NWaUVTZmQ3VFlWMURYM19iTXJTaUR5Y3RtWXVmNFQyYktYVzNiVkI5cWFZNUZKaFE0dHRIR1FsMjMwVDhEcV9r?oc=5",
         "source": "Le Temps",
-        "published": "Thu, 03 Sep 2026 07:00:00 GMT"
+        "published": "Fri, 19 Jun 2026 07:00:00 GMT"
+      },
+      {
+        "title": "Journée des contrôles à l’exportation et des sanctions",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Oa005bklsVzZKb2s2UUhZaWNzdThIT0k5Z1dMNGNxTjhBbXBvNWliVUd2ZEZycmZaNnpCY2plYlQ1aDlMRzYxQnpkTDZSQjBLQ01UTFBycklId3NRdDRKYk5YWE5zakdUbFM1cUdGMmQybXJoUzhWcDVNMA?oc=5",
+        "source": "Staatssekretariat für Wirtschaft SECO",
+        "published": "Tue, 09 Jun 2026 13:34:27 GMT"
+      },
+      {
+        "title": "Les entreprises exportatrices sont les moteurs de la productivité suisse",
+        "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLXZmdXRxMGU5VlFXSlVKTml3RTJ3NzhtTExMQWVqSWJxRjE1TUZYTk13OU9NSVA3NTU2dGExQ2lIWXlqSlBpZjVwZnZqNW84cU9JRjVjX1lIN3J6Z3RUMmhleXZiZTVONW1GV09kM0c4Zkh3b0Jaa1lNQjA4VE11Z1lBX19DTGkyV0Y0TC1FVnFiaS1HVGhqSm1DRE1LbHBGVUhSSmM4ZEpxZkxhZ0pUaWpYcEU?oc=5",
+        "source": "Economiesuisse",
+        "published": "Thu, 19 Mar 2026 07:00:00 GMT"
       },
       {
         "title": "Résiliente, mais pas à l’abri: l’industrie suisse face à une double pression",
@@ -177,28 +183,22 @@
         "published": "Mon, 21 Sep 2026 07:00:00 GMT"
       },
       {
+        "title": "Meilleur cadre pour les sciences de la vie et la pharma",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb3RxbVUydHM5RFNmLXNhYUJteVZ6SHNLSXJkSlRzeEhSMG9raEZ3aTVWZGdGZk14bXFLeE4tWEhTcDIxa0hmRi11cGw2THpNYldSenFqU2hkMkJQU2xPekdzNjdNRUxkWDd4TThfZTg2ODB0UHpOV2NMVF9jWl9pNGxPajcwUng4LTBmdDV0aThEd3c1blJJTw?oc=5",
+        "source": "Rhône FM",
+        "published": "Fri, 11 Dec 2026 12:30:00 GMT"
+      },
+      {
         "title": "Ce plan socialiste pour soutenir l'économie suisse est rejeté",
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNMEd2RVdVbUpmZTBXVjNEc2Z5dDN3X3h4N2d2OTJXdGZpQVVDQzFfSnZZazFVZE9DMXhrdGRnZVJKNnAzdzh5cm9vb3EyUVF4Yk4tRDlVZ04zZzdzbTdCRndNNlpOYmhxME91V3F4Qm5lYkpNTHNFOGFLdU1OZHhwNkRoQjVCbmZJOTh0MlJmc1Z3WURBWjV0RzF2VnYtVFhOdGNGZEdtNzlsMVMtOFZfWEJsWE4?oc=5",
         "source": "Watson",
         "published": "Fri, 21 Aug 2026 07:00:00 GMT"
       },
       {
-        "title": "La Suisse, une petite nation au cœur du commerce mondial",
-        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUlpGalEzOVRXeFRiM0ttRVZ1YUcyQlRjczJLQ3lVZHI0SFZ4czViNy1VRTZ0WUNYSHlkLVM4ejJ3bzRmUEVUZkNFRUJmT2lja1gzTGJCbDJlWjY5UWRKTlhjcFVmRk8ycnVXWWdRQm9sSkF6MzRjcjdQbm1ISXR3UWxmVXlRdE9feEdtQW1BME9ueVl1Q2JpWGRjYnRDbG84YUxqeEhXZ1AtRG1WelhPSHFvYm1Zc09zRzFPcw?oc=5",
-        "source": "SWI swissinfo.ch",
-        "published": "Tue, 20 Oct 2026 07:00:00 GMT"
-      },
-      {
-        "title": "Face aux Etats-Unis et à la Chine, la position de la place pharmaceutique suisse n’est pas acquise, avertit le secteur",
-        "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNRTVYWDVTeU1BWlF0ZlR1Z3NPd0tPUmljbWc5OFFTWHVKSTNQU0hESEhmdHkyN2lLUjRxcTJTWW0zMFIySmZZdldHb0lNbFUyQjJQVjVidUNJWEhINzhCSkRHWHJjTWdjQm5IaWJFTlBZektVYnd3Y1FGVnlUYll3NkpmZW14QXdhWldXLUZrU0VyczZrVTlTdEFJOHE4RlFnVDRMd3pFQzQ2b1A0V2plRVUwNTI0MXYyZXNJUVFNcmNsWTJ3OVdRZ1dtMW15Rk8wZW5JNjZHcE1vRDcwRXhXUU90VV9FdzVuY3k3Q19GZ3hSVEVV?oc=5",
-        "source": "Le Temps",
-        "published": "Fri, 31 Jul 2026 07:00:00 GMT"
-      },
-      {
-        "title": "«La Suisse porte une responsabilité particulière lorsqu’elle exporte des armes»",
-        "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQSWo3SEtkUzg5X0gzZDJnUlQ5eGRyVnpmTTg4bE9kVndLd2dnVnRwYW9WVThTWWtMcUNWT1JjaHMwWmRuLWwzOXd6RFpEbXFpQ3RPTXRpaTdxVnlqMFdTbGhWOC1kTGJfRktuTC01aUxMc0J2emFPYjZGZXlvdkVPc0ozUDYxRUZ6UEh0YUhfSm5BdUtEZWdCVHo3aC1nWG5RbXhnaVFoN2RhQmc1ck1oWDE5aENpMWpKWFAxZHI5ZTR4WG1BNjd4VzZjQ2R5RUU?oc=5",
-        "source": "SWI swissinfo.ch",
-        "published": "Thu, 22 Oct 2026 07:00:00 GMT"
+        "title": "Dans un contexte de crise à l’international, l'économie vaudoise marche au ralenti",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jZHJwMlhmYmRMcHNIZ0xKcDRrMGlieUNCcnJkNDZHcHVvcE9lLWhoUTNqeGxkVkRIQmJ5Ui1yMjlhc2MzYWxUT1ZpbEVLNDcxTXBrRkFHdG5JTGN3QjNPZ0VjUkhsYjFGMVMyc042YTVHRlNycW84YXhETGJKdw?oc=5",
+        "source": "24 Heures",
+        "published": "Tue, 28 Apr 2026 07:00:00 GMT"
       }
     ]
   },
