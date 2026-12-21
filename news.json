@@ -1,18 +1,18 @@
 {
-  "updated": "2026-12-21T05:34:33+00:00",
+  "updated": "2026-12-21T15:10:25+00:00",
   "categories": {
     "Suisse & Monde": [
-      {
-        "title": "Trump, Epstein et un G20 avec Poutine: les meilleures caricatures de la semaine",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOY1pjZ1FRUWJ0aDUycWJHbGVHZ2FLWG51a1hSZUJTMHhVZkloZGZLWlp2N2dOQUNsS1NtZldSUFdOamNfSnI2clhCWmZkZThPbWhtTlVqSGl1UTZNQ1lxbE9Hb0hmVlFDQ1VSX2EzXzg2OG1aUnU2TGZmQXE5MVV4al81UEhUZWVmUXhFekVpM0pGVklkODdQRnd3Zm5KYWJkLWFIZTBUZTQyOUhCR0d6VVZBejk2cEJjZjJnQ3NKOXVoNnczbk5TODM1VWxoQ2JUM3l3amgwWnhBTW8?oc=5",
-        "source": "Watson",
-        "published": "Sun, 20 Dec 2026 19:51:33 GMT"
-      },
       {
         "title": "La Genève internationale a besoin d’une Suisse neutre",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUzNYTE9la25jMzA5Zk1JbXA0eDRsSjBxcXlDZkRIR2FLTWZjNUUtTTJJUWZ1aERNWUtfaW1MZFdNSXBkcm9ma3czUk1OVmt5Y3lOX1dOdmdlYnREZDNmeURzdjgtMXJ0MHA4Z2lkRW5XUDJXMUwzVWxwbGQyX0tmdGxKZTBtTHdvc1VrNlFWVVptbjJiSXk2QVYzc1dvSUVDTlpZb01CQ1FKUGc?oc=5",
         "source": "UDC Suisse",
         "published": "Wed, 23 Sep 2026 07:00:00 GMT"
+      },
+      {
+        "title": "Trump, Epstein et un G20 avec Poutine: les meilleures caricatures de la semaine",
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOY1pjZ1FRUWJ0aDUycWJHbGVHZ2FLWG51a1hSZUJTMHhVZkloZGZLWlp2N2dOQUNsS1NtZldSUFdOamNfSnI2clhCWmZkZThPbWhtTlVqSGl1UTZNQ1lxbE9Hb0hmVlFDQ1VSX2EzXzg2OG1aUnU2TGZmQXE5MVV4al81UEhUZWVmUXhFekVpM0pGVklkODdQRnd3Zm5KYWJkLWFIZTBUZTQyOUhCR0d6VVZBejk2cEJjZjJnQ3NKOXVoNnczbk5TODM1VWxoQ2JUM3l3amgwWnhBTW8?oc=5",
+        "source": "Watson",
+        "published": "Sun, 20 Dec 2026 19:51:33 GMT"
       },
       {
         "title": "Suisse: Haas met fin à sa carrière internationale",
@@ -165,12 +165,6 @@
         "published": "Fri, 19 Jun 2026 07:00:00 GMT"
       },
       {
-        "title": "Journée des contrôles à l’exportation et des sanctions",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Oa005bklsVzZKb2s2UUhZaWNzdThIT0k5Z1dMNGNxTjhBbXBvNWliVUd2ZEZycmZaNnpCY2plYlQ1aDlMRzYxQnpkTDZSQjBLQ01UTFBycklId3NRdDRKYk5YWE5zakdUbFM1cUdGMmQybXJoUzhWcDVNMA?oc=5",
-        "source": "Staatssekretariat für Wirtschaft SECO",
-        "published": "Tue, 09 Jun 2026 13:34:27 GMT"
-      },
-      {
         "title": "Résiliente, mais pas à l’abri: l’industrie suisse face à une double pression",
         "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRXJWWnR0SE03R2RicTNSS19mV1YtMmx1UzdSekdzck83ZlJrcG5vRHd5YklhRWVjYkhYYTdtNlZVa0xEQnA0NkNaRXdIcnFLdWtyODFkeDYyWHBSajdUall6ZXpjT2EyalJGVWV3c1U1eGFheEU0NW1RX2E2c2EzOWY4RDY4VlJKZjJPek1Sa0JsNU9haG5WQ0VjRlVFZllXUHdlcHVQTkJvQmZqaVNyZHlYYmdJUUpJM2d0dUt6d3c1RXI1WXVwWDE5bXViR2FjYl9xOUQ2OUdMTEFUTkNTZ0k4dVE?oc=5",
         "source": "allnews.ch",
@@ -181,6 +175,12 @@
         "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLXZmdXRxMGU5VlFXSlVKTml3RTJ3NzhtTExMQWVqSWJxRjE1TUZYTk13OU9NSVA3NTU2dGExQ2lIWXlqSlBpZjVwZnZqNW84cU9JRjVjX1lIN3J6Z3RUMmhleXZiZTVONW1GV09kM0c4Zkh3b0Jaa1lNQjA4VE11Z1lBX19DTGkyV0Y0TC1FVnFiaS1HVGhqSm1DRE1LbHBGVUhSSmM4ZEpxZkxhZ0pUaWpYcEU?oc=5",
         "source": "Economiesuisse",
         "published": "Thu, 19 Mar 2026 07:00:00 GMT"
+      },
+      {
+        "title": "Meilleur cadre pour les sciences de la vie et la pharma",
+        "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQb3RxbVUydHM5RFNmLXNhYUJteVZ6SHNLSXJkSlRzeEhSMG9raEZ3aTVWZGdGZk14bXFLeE4tWEhTcDIxa0hmRi11cGw2THpNYldSenFqU2hkMkJQU2xPekdzNjdNRUxkWDd4TThfZTg2ODB0UHpOV2NMVF9jWl9pNGxPajcwUng4LTBmdDV0aThEd3c1blJJTw?oc=5",
+        "source": "Rhône FM",
+        "published": "Fri, 11 Dec 2026 08:00:00 GMT"
       },
       {
         "title": "Ce plan socialiste pour soutenir l'économie suisse est rejeté",
