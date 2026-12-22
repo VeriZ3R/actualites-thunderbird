@@ -1,56 +1,7 @@
 {
-  "updated": "2026-12-21T22:59:49+00:00",
+  "updated": "2026-12-22T06:41:19+00:00",
   "categories": {
-    "Suisse & Monde": [
-      {
-        "title": "La Genève internationale a besoin d’une Suisse neutre",
-        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUzNYTE9la25jMzA5Zk1JbXA0eDRsSjBxcXlDZkRIR2FLTWZjNUUtTTJJUWZ1aERNWUtfaW1MZFdNSXBkcm9ma3czUk1OVmt5Y3lOX1dOdmdlYnREZDNmeURzdjgtMXJ0MHA4Z2lkRW5XUDJXMUwzVWxwbGQyX0tmdGxKZTBtTHdvc1VrNlFWVVptbjJiSXk2QVYzc1dvSUVDTlpZb01CQ1FKUGc?oc=5",
-        "source": "UDC Suisse",
-        "published": "Wed, 23 Sep 2026 07:00:00 GMT"
-      },
-      {
-        "title": "Suisse: Haas met fin à sa carrière internationale",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX0RkRTB1aURHN1RfbmNaQnlzclc5QmdXRGhualBSdGFUcEhCRUwyRUNwVUFnZ1p4LV9OcGhrMEp6R1c3dlM3bld1TVV0S2h0MldqZEltbTlqT0V3bUhLczd6X0w3anRxc1BlbG56ZDVvNHoxVDB2UTM5TThBWXo4TlExT1MwZFB0NmdYTEhTZw?oc=5",
-        "source": "Rhône FM",
-        "published": "Sun, 13 Dec 2026 15:13:07 GMT"
-      },
-      {
-        "title": "Trump, Epstein et un G20 avec Poutine: les meilleures caricatures de la semaine",
-        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOY1pjZ1FRUWJ0aDUycWJHbGVHZ2FLWG51a1hSZUJTMHhVZkloZGZLWlp2N2dOQUNsS1NtZldSUFdOamNfSnI2clhCWmZkZThPbWhtTlVqSGl1UTZNQ1lxbE9Hb0hmVlFDQ1VSX2EzXzg2OG1aUnU2TGZmQXE5MVV4al81UEhUZWVmUXhFekVpM0pGVklkODdQRnd3Zm5KYWJkLWFIZTBUZTQyOUhCR0d6VVZBejk2cEJjZjJnQ3NKOXVoNnczbk5TODM1VWxoQ2JUM3l3amgwWnhBTW8?oc=5",
-        "source": "Watson",
-        "published": "Sun, 20 Dec 2026 19:51:33 GMT"
-      },
-      {
-        "title": "Drame de Crans-Montana, actualité internationale... Guy Parmelin s'entretiendra avec Giorgia Meloni et Sergio Mattarella",
-        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQY2FENFRnSlhKOXZyUUxycklTd01kc25EMDhKYjhsUFBVVG9sNjlsS0hiLW93WkxfVE1Od29tVW16VnpwaDNBTXFzYVlPUEZ6ZF9yUy1nakdZenZnOXhnT2tQVDM0ZTZQVVVPRUFLOW5PYzUxY3NPWG1UMk5iU0dod2lKYlFXcTF4eFRJT0Nuc1B4dTdjbFBvZ1FqLUxXck1ielNYZ3d0NmY4RklYc0pqd2ZlMnJLWUNDNlJ3YmNEMUdZOG9sbnh1RnlvbW5JaVJVdzF3T0RLVHhmX0M4OGNj?oc=5",
-        "source": "Le Temps",
-        "published": "Thu, 30 Apr 2026 07:00:00 GMT"
-      },
-      {
-        "title": "\"Profondément désolé\" concernant sa panne mondiale, Microsoft annonce la reprise de ses services",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWHlsaVJNMl9FOENFTGs2dEgzZWVMbkw2TlpTalViZmdaOHBldFJyXy1yYlZ1TGEzV3pQbVFkNGNDYVRIczByTEpMME1vSTlBVzZpYmtNVEk5VloyZDcxSHUwRklzblFtbzM1RnA4eFV4RmdLR3diaTVJb1NRVDU1WnhzSVVKY2U2UXhqWTFxOGsyeWk5V2VCRXVhcnBvTWdVM0lUUkxxMlFuTENuRFM1V1pyY0kxdDBtVU05eFdB?oc=5",
-        "source": "rts.ch",
-        "published": "Fri, 13 Nov 2026 08:00:00 GMT"
-      },
-      {
-        "title": "La Suisse en passe de devenir le prochain pays hôte des Jeux olympiques d'hiver 2038?",
-        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcHUwcmRVNnpRbTZfb3hLcVFueFVHNVA5YlVPTW5BRnR4R1ppX29MajZDSWZ2Tjc0SmhERkF2V1pMM0hEZzY3UlZYRDlKTVpOaXE2U2dGUXJTQ0NqRkZjM0RHdy01bkswLXdnYnVrMUVwbExOSWFMOV80aUVvZDYza2M1VmJyREtyY3B6Y3NOU2JRYldRemJfMzROQVNFQ1NKcGoyNnJVSDdrNmxlN19oVy1DNmNlMHhrQkRDR3pla1pRX1RkWDBvOTk0RlJIemFpMFp0ZA?oc=5",
-        "source": "tv5monde",
-        "published": "Thu, 03 Dec 2026 08:00:00 GMT"
-      },
-      {
-        "title": "Vidéo Suisse | Le Nouvelliste - L'actualité valaisanne, suisse et internationale",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4WDNCNUtXVEJwcUJJMHQ2SzExYVBoVUEwcmR0ODRXdU85amtabmFPazFsNmxlekdsa1RQbXYxblhMeGx2OWpyRlUxZGJ4QW5LbXoxcjFNN21iU2lUcFk1dFV3aVQ0VWc?oc=5",
-        "source": "Le Nouvelliste",
-        "published": "Tue, 17 Nov 2026 09:30:35 GMT"
-      },
-      {
-        "title": "La Suisse souhaite une feuille de route internationale pour l’abandon progressif des combustibles fossiles",
-        "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOR2tDRUlhQ2ZyYm95OXdsUkFXN1p1Ymd2TVlyb2g0a0RFX1QyeFNSdlFxRHA5ODB3cEZWUXpGNzFqQnBEVlBpR0hIX253c1M0Ti01NlJNVDZyVWZYbk9sQThvQldEY3A3SjRyTGZ5ZkJULUVwSHNMa3llMTJaa1BNMjVlQzRXRjc2aUx2Q0xPcXB2cnlEbmRzb09OYmZVM1BNWFRKbGJTRFZEMFJ2czYxTWxYdndzd1JUUWVfXzJEblp4R3pvbjZ4VGtkMHpIVEhMT0lEeUJ0UnVLVVFabk9zNjAxbmJrYkx2SS1oaEUxUjRtNklROWRWOFhR?oc=5",
-        "source": "SWI swissinfo.ch",
-        "published": "Tue, 21 Apr 2026 07:00:00 GMT"
-      }
-    ],
+    "Suisse & Monde": [],
     "Horlogerie": [
       {
         "title": "Pourquoi le Japon gagne la bataille des montres",
@@ -103,6 +54,12 @@
     ],
     "Sciences & Technologies": [
       {
+        "title": "En 2013, la NASA envoie une image de la Joconde par laser : une sonde en orbite autour de la Lune la reçoit à 300 bits par seconde",
+        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPcFd6cGtyRDJ1T0Zud0x3WEY2S0tmZFVHbmxrZFNPQmliNnpvc3JTUldTNTdfcWZZUDVVMi1DVXlTU0JoN25vQ3J3V0RnSXBPSUNjN0ZfMXVzeG5nMDRhZVlIcFJleVkxdWlPTFRoOFpNRmx2OHQxSkN1OXZNNnhTQ1hadDlKMmhUVTBsSmJ5bDJsWGxBT1VLTmFlMVlkeFBSOU94RXpMR2NRZnh0Nk1lMzNOekQyaVJRMWZpMDBFcTkzempMaVdCTk5lUU1ZX0I2MFBNT2x1WHh0X2Izc3BLMkhaQzUzZFFQVW4tTjdPTl94RXBBMVFkYUJPU2ljVFNUMHc1ZjBEc3VmTm1Dc0hucDVQNA?oc=5",
+        "source": "Science et vie",
+        "published": "Mon, 21 Dec 2026 16:20:00 GMT"
+      },
+      {
         "title": "La NASA teste la communication quantique aérienne : des photons transmis entre un avion et une station au sol",
         "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNZDltSk9ZMlc0ampQa2x1ZlJpbmNrY0hyeFVmc2MyN0d1UkJXUl9UV3AzY1h4Q0pZSER3eUNvRWVqRFVaNG02YTNGVlRXa0dEZDRlX09US2lULVVndTliVEFFWEJBRnYxTm1laWFzR3dHZUtQbkd1RlJBWVIxVExSQ0I5OE5IUVVXUGV2NVpUb1ByeDV2RVlkSkNRNWcxZlBNdGpZVlpyNXBHQW5Ddk5PNFZSUDR3REsyMWRReHBR?oc=5",
         "source": "KarloBag.eu",
@@ -125,12 +82,6 @@
         "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZGdZb3FtTFViYzZDR3I1SmpjSURmeThpU05fcGt5LXB5LV8wTDI2ODVMeXdCY2k4cG9yZldBSmp6TkcteHVfSmdSSzhIcWVlWnJPRHF3Q3Z1Qk1tSkw1aDRWNzN4RXkzQVVKUHl4am1ha1pfc3B5X0J2VGk0Q1JQcjNjR1BoTFplVE1CZks2Y0NMZ19TaGpZSWxmcENqcWtSX1AzQURfY0hTMzNXRDc5T3ZJRDI4SThZZFg1b3ZqRW14eVZSWTlYbFFIWEN4V05wemh2ZEF3dnY4WFRCZWl0NQ?oc=5",
         "source": "Journal du Geek",
         "published": "Thu, 19 Nov 2026 08:00:00 GMT"
-      },
-      {
-        "title": "En microgravité, des cubes de graphène propulsés par laser ouvrent la voie à une propulsion spatiale sans carburant",
-        "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQNjhIOXV3aHJWc2lJLXdENE5NRmNUVWpPelVBaktEMFRkb3c3NkZlY1RSWklSWHBseGpSNDhrSmY3TWJjNDhQV1BlYWVVT1JuS1JVZFV3dUNFcm5iLXVveVZ0YjJKbWZETFBZbXBqRU5pZWVWX1F5TjBUWDBGdVhCS0JKSFhUS1FkYllsY3VtYVBnS0dMVEU3WkRCX0FET0hUNVVPVlEydmszTkpUZnlHWWYtWEJKZUhtSkJJVk41WXdDa2l6dEd1WTBUT3o5eXJnME1LYXlYMWtyQUJwUmQ1amttWGc3cFB4a2FiZnlsSF9Cc09VWlZ2X1N6WTFlV2dfMmc?oc=5",
-        "source": "Science et vie",
-        "published": "Tue, 14 Apr 2026 07:00:00 GMT"
       },
       {
         "title": "Le Pentagone et la DIA dévoilent des détails jusqu'ici invisibles du mystérieux avion spatial de la Chine, le « dragon divin »",
@@ -165,12 +116,6 @@
         "published": "Fri, 19 Jun 2026 07:00:00 GMT"
       },
       {
-        "title": "Journée des contrôles à l’exportation et des sanctions",
-        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9Oa005bklsVzZKb2s2UUhZaWNzdThIT0k5Z1dMNGNxTjhBbXBvNWliVUd2ZEZycmZaNnpCY2plYlQ1aDlMRzYxQnpkTDZSQjBLQ01UTFBycklId3NRdDRKYk5YWE5zakdUbFM1cUdGMmQybXJoUzhWcDVNMA?oc=5",
-        "source": "Staatssekretariat für Wirtschaft SECO",
-        "published": "Tue, 09 Jun 2026 13:34:27 GMT"
-      },
-      {
         "title": "Résiliente, mais pas à l’abri: l’industrie suisse face à une double pression",
         "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNRXJWWnR0SE03R2RicTNSS19mV1YtMmx1UzdSekdzck83ZlJrcG5vRHd5YklhRWVjYkhYYTdtNlZVa0xEQnA0NkNaRXdIcnFLdWtyODFkeDYyWHBSajdUall6ZXpjT2EyalJGVWV3c1U1eGFheEU0NW1RX2E2c2EzOWY4RDY4VlJKZjJPek1Sa0JsNU9haG5WQ0VjRlVFZllXUHdlcHVQTkJvQmZqaVNyZHlYYmdJUUpJM2d0dUt6d3c1RXI1WXVwWDE5bXViR2FjYl9xOUQ2OUdMTEFUTkNTZ0k4dVE?oc=5",
         "source": "allnews.ch",
@@ -199,8 +144,16 @@
         "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9jZHJwMlhmYmRMcHNIZ0xKcDRrMGlieUNCcnJkNDZHcHVvcE9lLWhoUTNqeGxkVkRIQmJ5Ui1yMjlhc2MzYWxUT1ZpbEVLNDcxTXBrRkFHdG5JTGN3QjNPZ0VjUkhsYjFGMVMyc042YTVHRlNycW84YXhETGJKdw?oc=5",
         "source": "24 Heures",
         "published": "Tue, 28 Apr 2026 07:00:00 GMT"
+      },
+      {
+        "title": "Emmenée par l’industrie pharmaceutique, l’économie suisse a pressé sur l’accélérateur ce printemps",
+        "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeF8td3pEY3AtVkl2bU5hTmhSeEg3UWNpV2dpY3QwSFBOLXdaUnFJMThpd3Rpang4QndnM1FKZXo4aWthV2czR1ItaDUxQ25lN1lud1BJeWdMY2xFRGhtU3F1QnlidXFsdGk2SWdfejNVTE9pQlItcmlUaWRqb1BtVElMaW1WcnpUNnBaQllvX2ZJTk5YQi1LeWg0UmQtNmI3SHlMMnRvY04xYUtza2d6c3hNRGYtZWI0cFBWWUVNdEpmY2hmZUtzZw?oc=5",
+        "source": "Le Temps",
+        "published": "Thu, 03 Sep 2026 07:00:00 GMT"
       }
     ]
   },
-  "errors": {}
+  "errors": {
+    "Suisse & Monde": "HTTP Error 429: Too Many Requests"
+  }
 }
