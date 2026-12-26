@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T05:49:20+00:00",
+  "updated": "2026-12-26T12:57:51+00:00",
   "categories": {
     "Suisse & Monde": [
       {
@@ -7,12 +7,6 @@
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUzNYTE9la25jMzA5Zk1JbXA0eDRsSjBxcXlDZkRIR2FLTWZjNUUtTTJJUWZ1aERNWUtfaW1MZFdNSXBkcm9ma3czUk1OVmt5Y3lOX1dOdmdlYnREZDNmeURzdjgtMXJ0MHA4Z2lkRW5XUDJXMUwzVWxwbGQyX0tmdGxKZTBtTHdvc1VrNlFWVVptbjJiSXk2QVYzc1dvSUVDTlpZb01CQ1FKUGc?oc=5",
         "source": "UDC Suisse",
         "published": "Wed, 23 Sep 2026 07:00:00 GMT"
-      },
-      {
-        "title": "Suisse: Haas met fin à sa carrière internationale",
-        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX0RkRTB1aURHN1RfbmNaQnlzclc5QmdXRGhualBSdGFUcEhCRUwyRUNwVUFnZ1p4LV9OcGhrMEp6R1c3dlM3bld1TVV0S2h0MldqZEltbTlqT0V3bUhLczd6X0w3anRxc1BlbG56ZDVvNHoxVDB2UTM5TThBWXo4TlExT1MwZFB0NmdYTEhTZw?oc=5",
-        "source": "Rhône FM",
-        "published": "Sun, 13 Dec 2026 15:13:07 GMT"
       },
       {
         "title": "\"Profondément désolé\" concernant sa panne mondiale, Microsoft annonce la reprise de ses services",
@@ -25,6 +19,12 @@
         "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQY2FENFRnSlhKOXZyUUxycklTd01kc25EMDhKYjhsUFBVVG9sNjlsS0hiLW93WkxfVE1Od29tVW16VnpwaDNBTXFzYVlPUEZ6ZF9yUy1nakdZenZnOXhnT2tQVDM0ZTZQVVVPRUFLOW5PYzUxY3NPWG1UMk5iU0dod2lKYlFXcTF4eFRJT0Nuc1B4dTdjbFBvZ1FqLUxXck1ielNYZ3d0NmY4RklYc0pqd2ZlMnJLWUNDNlJ3YmNEMUdZOG9sbnh1RnlvbW5JaVJVdzF3T0RLVHhmX0M4OGNj?oc=5",
         "source": "Le Temps",
         "published": "Thu, 30 Apr 2026 07:00:00 GMT"
+      },
+      {
+        "title": "Suisse: Haas met fin à sa carrière internationale",
+        "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQX0RkRTB1aURHN1RfbmNaQnlzclc5QmdXRGhualBSdGFUcEhCRUwyRUNwVUFnZ1p4LV9OcGhrMEp6R1c3dlM3bld1TVV0S2h0MldqZEltbTlqT0V3bUhLczd6X0w3anRxc1BlbG56ZDVvNHoxVDB2UTM5TThBWXo4TlExT1MwZFB0NmdYTEhTZw?oc=5",
+        "source": "Rhône FM",
+        "published": "Sun, 13 Dec 2026 15:13:07 GMT"
       },
       {
         "title": "Vidéo Suisse | Le Nouvelliste - L'actualité valaisanne, suisse et internationale",
@@ -59,16 +59,16 @@
         "published": "Tue, 16 Jun 2026 07:00:00 GMT"
       },
       {
-        "title": "L’horlogerie en 1927: des changements structurels majeurs",
-        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdmYtbjJYdFJGRi1JTVFlN2V5T0JSZnFacTIyVWZPOUZYVXZpdkxueC1UMjdnSFp1SXVUYjB0RS15MVMtUEtQRTZ6QWp3VHd1cWlCak9VNDhWVkRNRGRMUG5VcUtMcUw0SFdnM3d2dVF6Zjl1cnQyNWRBdG1kRDNvcXNQZmliYmRNS0JBWkd4bDEzdVk0LUNSdTY1U0JXdHlmcktQdDlKUU5Fb0xLWldPbDZPaEgtdw?oc=5",
-        "source": "Europastar.ch",
-        "published": "Sun, 08 May 2022 07:00:00 GMT"
-      },
-      {
         "title": "Horlogerie : les musées-boutiques à découvrir cet été",
         "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNWdzS3o4WlNJWHptbmhDMG8xMElSbl90eFVnYkhFSnAtY3UxMHRhYXFYaURtaGVrWjFhaHIxYnFHa285a2d1Z2VuZlUzSWQ0VzE3dEl5OElNVlpMcWNBemJYVVN4LWtxMmV3bXJ3bmlvN01sbjQwQWVrMTFJZ2g3R3JDZzdrRXBCNkhzaVpvOUkyVkEtV1hkNEQ4Q3bSAaIBQVVfeXFMT2VNUzFRX0hPcVI2RXBKS1g5YzZDZDJYYVRxS2xhSWxYMkotRFNYMHF5aHhmSkN1azNkME0tVDdicVVKdzZ6UEMwQ3dKaUhYcGMxaFROUXgzVEZSU1dwa2xqYjVvTGxQQXZYMllfVWQwM1BsY2hUZkF4bF9SaWxpamhWeHZmSW5GQm9qRE1BMEZfb3JybGpXZ2kzTEtuUTVaS3dn?oc=5",
         "source": "Journal du Luxe",
         "published": "Fri, 31 Jul 2026 07:00:00 GMT"
+      },
+      {
+        "title": "L’horlogerie en 1927: des changements structurels majeurs",
+        "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOdmYtbjJYdFJGRi1JTVFlN2V5T0JSZnFacTIyVWZPOUZYVXZpdkxueC1UMjdnSFp1SXVUYjB0RS15MVMtUEtQRTZ6QWp3VHd1cWlCak9VNDhWVkRNRGRMUG5VcUtMcUw0SFdnM3d2dVF6Zjl1cnQyNWRBdG1kRDNvcXNQZmliYmRNS0JBWkd4bDEzdVk0LUNSdTY1U0JXdHlmcktQdDlKUU5Fb0xLWldPbDZPaEgtdw?oc=5",
+        "source": "Europastar.ch",
+        "published": "Sun, 08 May 2022 07:00:00 GMT"
       },
       {
         "title": "Seiko fête ses 145 ans",
@@ -89,16 +89,16 @@
         "published": "Wed, 12 Nov 2025 08:00:00 GMT"
       },
       {
-        "title": "Julien Tornare, CEO de Hublot: «Hublot va rééquilibrer ses investissements»",
-        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNTJNX0lCR2hUcWZyQ2NsY1JnU3lPdEs1azVmY1ZtSTlWLVpVMGJVR0ZhUHQtVGR0Y1NQYWZWclVxX3drSGp1Mm93Z202MXNKWTlQQTloTmp0SGNnQ3VjQzFjc1lSaEJMQ1E3XzVhSWRHZ09RVzkzXzNsa1M2RnJjVnlLMEtEZU56WS1nUnl6SlF1M0RWWGQ3N0VRSjY4dWJ0UDk4?oc=5",
-        "source": "Luxury Tribune",
-        "published": "Thu, 15 Jan 2026 08:00:00 GMT"
-      },
-      {
         "title": "Les 27 marques de montres suisses que vous devez absolument connaître (Rolex, Patek Philippe, F.P. Journe…)",
         "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPLXdtMDNtNnd2Ti1oLXdyRVF5RTB2UElCUTJGWVljR2NvZXltREhNbVZCeGdwSjN3SUtGR2doc2xUemFYV1hKVG5fQzhIdG1yemF0SGRJSWNRUjlONnhjdUgwdGVudXU4Mlp4b1Z2RnhlSk84b1pXVmV0a0gxc3ZvQ3d2UTZPbnBJQUpJVUVacHBMdEhhVU1pdQ?oc=5",
         "source": "GQ France",
         "published": "Tue, 13 Jan 2026 08:00:00 GMT"
+      },
+      {
+        "title": "Julien Tornare, CEO de Hublot: «Hublot va rééquilibrer ses investissements»",
+        "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQNTJNX0lCR2hUcWZyQ2NsY1JnU3lPdEs1azVmY1ZtSTlWLVpVMGJVR0ZhUHQtVGR0Y1NQYWZWclVxX3drSGp1Mm93Z202MXNKWTlQQTloTmp0SGNnQ3VjQzFjc1lSaEJMQ1E3XzVhSWRHZ09RVzkzXzNsa1M2RnJjVnlLMEtEZU56WS1nUnl6SlF1M0RWWGQ3N0VRSjY4dWJ0UDk4?oc=5",
+        "source": "Luxury Tribune",
+        "published": "Thu, 15 Jan 2026 08:00:00 GMT"
       }
     ],
     "Sciences & Technologies": [
