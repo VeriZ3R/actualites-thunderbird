@@ -1,13 +1,7 @@
 {
-  "updated": "2026-12-31T23:37:48+00:00",
+  "updated": "2027-01-01T06:49:02+00:00",
   "categories": {
     "Suisse & Monde": [
-      {
-        "title": "Affaire Bruel, fusillade à Aarau, sortie de GTA VI: dans le rétro de l’actualité Suisse et internationale 2026",
-        "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZ0VHbl9lbFh4OC1wMFRKUV9jSUM1azdtWjdaTWhTUUhQOVUwanQxX25KMVBPeGE2bDBRVVlGVmZiRS1rQTVLempFalZKR1AxZ19WMFhNOTNWZ0ZOdGdEVTQ1cGpUc3EyTHNZT3VMSGF5a3ZwVVh1Q1pUNGhxRnJuZGEyOWp5eEJuV01lS0RtZkxlaERlUEl1RnExYlZCTEk1M0Vua3EyOS1nZEhOU09zUDJGMDlWbmV5bmx1S2psaTIxUEFRS21vNFZqaHVmZHNSbUJYQ3Z1N1lfdkNfX012Y0VtV1o?oc=5",
-        "source": "Le Nouvelliste",
-        "published": "Wed, 30 Dec 2026 04:00:00 GMT"
-      },
       {
         "title": "La Genève internationale a besoin d’une Suisse neutre",
         "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUzNYTE9la25jMzA5Zk1JbXA0eDRsSjBxcXlDZkRIR2FLTWZjNUUtTTJJUWZ1aERNWUtfaW1MZFdNSXBkcm9ma3czUk1OVmt5Y3lOX1dOdmdlYnREZDNmeURzdjgtMXJ0MHA4Z2lkRW5XUDJXMUwzVWxwbGQyX0tmdGxKZTBtTHdvc1VrNlFWVVptbjJiSXk2QVYzc1dvSUVDTlpZb01CQ1FKUGc?oc=5",
@@ -27,6 +21,12 @@
         "published": "Thu, 30 Apr 2026 07:00:00 GMT"
       },
       {
+        "title": "Vidéo Suisse | Le Nouvelliste - L'actualité valaisanne, suisse et internationale",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4WDNCNUtXVEJwcUJJMHQ2SzExYVBoVUEwcmR0ODRXdU85amtabmFPazFsNmxlekdsa1RQbXYxblhMeGx2OWpyRlUxZGJ4QW5LbXoxcjFNN21iU2lUcFk1dFV3aVQ0VWc?oc=5",
+        "source": "Le Nouvelliste",
+        "published": "Tue, 17 Nov 2026 09:30:35 GMT"
+      },
+      {
         "title": "La Suisse en passe de devenir le prochain pays hôte des Jeux olympiques d'hiver 2038?",
         "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQcHUwcmRVNnpRbTZfb3hLcVFueFVHNVA5YlVPTW5BRnR4R1ppX29MajZDSWZ2Tjc0SmhERkF2V1pMM0hEZzY3UlZYRDlKTVpOaXE2U2dGUXJTQ0NqRkZjM0RHdy01bkswLXdnYnVrMUVwbExOSWFMOV80aUVvZDYza2M1VmJyREtyY3B6Y3NOU2JRYldRemJfMzROQVNFQ1NKcGoyNnJVSDdrNmxlN19oVy1DNmNlMHhrQkRDR3pla1pRX1RkWDBvOTk0RlJIemFpMFp0ZA?oc=5",
         "source": "tv5monde",
@@ -39,16 +39,16 @@
         "published": "Tue, 21 Apr 2026 07:00:00 GMT"
       },
       {
-        "title": "Vidéo Suisse | Le Nouvelliste - L'actualité valaisanne, suisse et internationale",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4WDNCNUtXVEJwcUJJMHQ2SzExYVBoVUEwcmR0ODRXdU85amtabmFPazFsNmxlekdsa1RQbXYxblhMeGx2OWpyRlUxZGJ4QW5LbXoxcjFNN21iU2lUcFk1dFV3aVQ0VWc?oc=5",
-        "source": "Le Nouvelliste",
-        "published": "Tue, 17 Nov 2026 09:30:35 GMT"
-      },
-      {
         "title": "VIDÉO. Suisse: la neutralité remise en question",
         "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQUlpMN0dqVldaOGc1ZW1icTdfSzl4eGI4emxPeTgwSEtsMFRuZWdpcFVHa0hlNGd1ek0wQ0lWMkVYQmR3OVBTaUhRZk5MaXJHUUY2c1dvSjFiSG9sOXNjQlhtUEZwb1RUSWd2TloxY3JPbkR3RlVUWlZ4bTFfY1h2Y00zbmJObFM4NTZGSk1QbkFCeGhJZW1FSVdodnludGdCLXc?oc=5",
         "source": "tv5monde",
         "published": "Sun, 29 Nov 2026 08:00:00 GMT"
+      },
+      {
+        "title": "L'inaction d'Ignazio Cassis concernant Gaza dénoncée par 25 avocats auprès de la Cour pénale internationale",
+        "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQQ00tQS1IRzczZHg4ZEdNTy1Hd0xTX0pHWC1WdUx6elBmaVJtM2tLQWgwQ0ExeWFDN1E5X3FXT0pKaDhEeHo5ekdNRlRyRjNqTXdPenVQWjFXU19vUktIUGlfYXBSU1RLbkFydDdwRkREUXk5RFI2WFJ0YUFDS05scVRNUUxYQmMxUkFjRG5ESnZ4aTZpTTVDZ3ppNGJfZlBvOG1SY0RjWDF6RHB1N2FyQ1pNSk1ieDRPVTB1Rm50TVp0azNUYktJc05yRHItWFJr?oc=5",
+        "source": "rts.ch",
+        "published": "Tue, 03 Feb 2026 08:00:00 GMT"
       }
     ],
     "Horlogerie": [
@@ -103,18 +103,6 @@
     ],
     "Sciences & Technologies": [
       {
-        "title": "Dassault confirme que son avion spatial sera bien pensé pour le vol habité",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNQllVWVlSZklVd1RhSDFTbUJJTUQ2eW1IZVZyb1FBSmF1dnZDRDBaX1FZcHVZVTExcHBCeUNXejdRLXRXOVRLQ19IdlBnaHA0aFJKclpsalI0TzJmZVVqN1lLUWM2Szdzc0RRSzZsSE85WDJPUFNwV1FWQ3RCNmpjUFBmanJoSG5PSV9abEFzN0lyMHBvUlBfemt2V3cxcDBpM2ZjVEhrM0ozVUQyRmg2MEt1VF84cElzOWYtbFR1aXp0cnljM1pNTnB0Y00?oc=5",
-        "source": "Science et vie",
-        "published": "Mon, 21 Sep 2026 07:00:00 GMT"
-      },
-      {
-        "title": "Tirer au laser sur des satellites : cette improbable expérience de l’ESA ouvre une nouvelle ère spatiale",
-        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOC1OQ2xTU2Zab2FZVzJtZmtZSkowOEk3TUdSM21YaWFxMkN6blJCZVo1dnZNNkZNUEFuM0k0RWZ1SG1lbzJsWFN6MmVuek5fbG5pT3ZHLU9JR3ZmWnFpTUluRTNqOUt0SFlZOGxyYXo3WHU0a2UzVXl1NDZaOEg1RXhuZmN2SXlVZUJwUHZTZVViOGxZRkRlelM5OExMRHdOOExOUExsYWNxZ29EMU04bHlvc1Q5b19ESkhRR1dEcFFhV0xpNjh0aUR5VnRObDlLLWJDUGk3ZE1lLXhQUi1mS2dB?oc=5",
-        "source": "Numerama",
-        "published": "Fri, 10 Apr 2026 07:00:00 GMT"
-      },
-      {
         "title": "L'avion spatial militaire ultra-secret de la Chine a été photographié par un satellite américain : un cliché déclassifié par le Pentagone",
         "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNZGdZb3FtTFViYzZDR3I1SmpjSURmeThpU05fcGt5LXB5LV8wTDI2ODVMeXdCY2k4cG9yZldBSmp6TkcteHVfSmdSSzhIcWVlWnJPRHF3Q3Z1Qk1tSkw1aDRWNzN4RXkzQVVKUHl4am1ha1pfc3B5X0J2VGk0Q1JQcjNjR1BoTFplVE1CZks2Y0NMZ19TaGpZSWxmcENqcWtSX1AzQURfY0hTMzNXRDc5T3ZJRDI4SThZZFg1b3ZqRW14eVZSWTlYbFFIWEN4V05wemh2ZEF3dnY4WFRCZWl0NQ?oc=5",
         "source": "Journal du Geek",
@@ -133,22 +121,34 @@
         "published": "Sun, 12 Jul 2026 07:00:00 GMT"
       },
       {
-        "title": "Pour concurrencer la Chine et les États-Unis, Dassault Aviation et OHB s'associent pour construire le premier avion spatial européen réutilisable",
-        "url": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNLW5McHJUQ0Itb0ZJVUVjSmg3WktwUmJscGFSR3lzRm10S1EwcGFpZnJPQ1BzLTBFSjhEZUNWX3dGRHBCcDIzR2c1VzBpeTk2djJvZDhXMDBnTG0wQzNmS2Nsc3RlNF9HdmRpek94NUZwbUt4TU54N3JBNGtNR0JZd1pibHV5Wi1jVHM4YmZCemE0c3lDX2R6RkVFQTd1OWUyNjkzMFV4UmRldGpITTVLaHRUS2ZzTkppc0ZrOEhVeXczXy1rVGM5aWZuNUMwRzFKNEtaNWt6dVdQZmkwYXNXWUdMRUV3SjFISmxaYzNIaEtnQXRCWUJMZHNTNUxRdlE5cDFfNUV4NmtUWk91T1lTeFh2d0prWjFLWlBXdjhubG9uQ2xuT0VUaWRpeGlnNlhNY3ZR?oc=5",
-        "source": "Science et vie",
-        "published": "Thu, 21 May 2026 07:00:00 GMT"
+        "title": "Tirer au laser sur des satellites : cette improbable expérience de l’ESA ouvre une nouvelle ère spatiale",
+        "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQOC1OQ2xTU2Zab2FZVzJtZmtZSkowOEk3TUdSM21YaWFxMkN6blJCZVo1dnZNNkZNUEFuM0k0RWZ1SG1lbzJsWFN6MmVuek5fbG5pT3ZHLU9JR3ZmWnFpTUluRTNqOUt0SFlZOGxyYXo3WHU0a2UzVXl1NDZaOEg1RXhuZmN2SXlVZUJwUHZTZVViOGxZRkRlelM5OExMRHdOOExOUExsYWNxZ29EMU04bHlvc1Q5b19ESkhRR1dEcFFhV0xpNjh0aUR5VnRObDlLLWJDUGk3ZE1lLXhQUi1mS2dB?oc=5",
+        "source": "Numerama",
+        "published": "Fri, 10 Apr 2026 07:00:00 GMT"
       },
       {
-        "title": "2,6 Gbit/s en plein vol : l’incroyable prouesse européenne au-dessus de Nîmes",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOFA4d2NmNHd2SUl5OTZZOHpjOHRoQ3ZTa0loaTZRVDJUbFhZVzktVDJOV2FWSkIzRnN0UEp5SkJnSjlWMnpWUy1HVkVMMW9vb2FJaThmVmFlZHRyUnliSVNETExHQzk0RmFycXowS1k1Nl90UU5meXpXM21LOGQxeFgybGw2MzdQN1VidE1zdlNWQ3VSUlVGQUh6WkRfa2szSElsMjZGeUM2T2ZFUWh3QzdKN0xLNVk?oc=5",
-        "source": "Numerama",
-        "published": "Thu, 26 Feb 2026 08:00:00 GMT"
+        "title": "Pour ravitailler ses satellites, la Chine teste ce bras robotique flexible",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPaS1QRVhGMHJka0EwWGNON2RBd19HRzZyMDUtajkwOU1reUZKYmtCRXdFaC0wT29ETEdMaUFWZGRSM0FaYVozcnVTRkZOOHJyQlFvakF0NXFCU1AwNkZDazlqMzZHT25odmtoRHdJeXV2bjJiS2pva0J1UTBUTVo5VlNwRVpNRXhhQnRZd0RtZFVtTVktVHBXNnU2dUNvSHR4Ym5SRG8tZ3N2UHR3NFl1azA4cGxhQ1BCZ0w1dmxIMERWaVYyYkRaeTlyOA?oc=5",
+        "source": "Science et vie",
+        "published": "Wed, 08 Apr 2026 07:00:00 GMT"
       },
       {
         "title": "SpaceX envoie une “navette fantôme” dans l’espace, et personne ne sait pourquoi",
         "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNOVNqenlXdUJibXVqQTF6emNYRE95b1JiUnk3SGR1cmxEdWFMZmV2TzRyODdlUS1fZmp5d3hqXy1UWThVczRqRnZpZFN5RDNIRVpwY2NnUWpjQ3J2Y0laVDZZX3M5akhXVTdoeGExWElyamJFalhMSXlqNXljMmVyWWlKVy1CMDJLeTJZT2VpWS1sdDdwMWVGcTkyYTZUT1dLTFpPVkY0VmFXcEs1M1F3czBjOGV6LVlQN3Z0a2YzQWJaU0ZIOUE?oc=5",
         "source": "Les Numériques",
         "published": "Fri, 22 Aug 2025 07:00:00 GMT"
+      },
+      {
+        "title": "La guerre se prépare en orbite : l’US Space Force dévoile le premier « porte-avions » spatial !",
+        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQYnZDYjlOTXhRUHBlaE55MTAzUEdveWMweVNYVkluRHBfbmNvRDI3b3pRLThLSzZkN3FBQmRhSFhOZWZTUzFTN3gyaXZ6dFMwWUFzS2ZmQ1FDQ0xYeHBSZXRYeEktcHg0ckZnVmFyYW9NWmRMSzY2VEdtU2NubWctTFo3bUsxVnhjS1EyMFA0N1ByemtKc0Z1X2xicS1TaXpGbExyc1V2OG9MQXRxM0ZOTUJYU1ZCZWhDcUx0Q2FNUHFULW5pNERnOFY1V1E3REFlQmlSOXdMeWg?oc=5",
+        "source": "Futura, le média qui explore le monde",
+        "published": "Thu, 27 Mar 2025 07:00:00 GMT"
+      },
+      {
+        "title": "2,6 Gbit/s en plein vol : l’incroyable prouesse européenne au-dessus de Nîmes",
+        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOFA4d2NmNHd2SUl5OTZZOHpjOHRoQ3ZTa0loaTZRVDJUbFhZVzktVDJOV2FWSkIzRnN0UEp5SkJnSjlWMnpWUy1HVkVMMW9vb2FJaThmVmFlZHRyUnliSVNETExHQzk0RmFycXowS1k1Nl90UU5meXpXM21LOGQxeFgybGw2MzdQN1VidE1zdlNWQ3VSUlVGQUh6WkRfa2szSElsMjZGeUM2T2ZFUWh3QzdKN0xLNVk?oc=5",
+        "source": "Numerama",
+        "published": "Thu, 26 Feb 2026 08:00:00 GMT"
       }
     ],
     "Économie": [
